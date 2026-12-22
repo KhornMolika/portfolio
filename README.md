@@ -71,7 +71,8 @@ Assets:
 - `public/images/portrait-avatar.png` — clean transparent cutout of the real photo, used in the framed photo card and torn band
 - `public/images/avatar-head.png` — square head-and-shoulders crop used as the contact-card avatar
 - `public/Khorn-Molika-Resume.pdf` — one-page public résumé (referee contacts removed)
-- `public/og-image.png` — 1200×630 social preview
+- `public/og-image.png` — 1200×630 social preview for the home page
+- `public/og/{slug}.png` — dedicated 1200×630 Open Graph cards for each case study
 - `public/favicon.svg` — KM. mark
 
 ## Project structure

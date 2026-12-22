@@ -48,6 +48,8 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.github }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
+  applicationName: "Khorn Molika — Portfolio",
+  manifest: "/manifest.webmanifest",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -61,6 +63,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1200,
         height: 630,
+        type: "image/png",
         alt: "Khorn Molika — full-stack developer at the FinTech Center of FSA in Phnom Penh",
       },
     ],

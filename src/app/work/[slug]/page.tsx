@@ -28,6 +28,7 @@ export async function generateMetadata({
   if (!study) return {};
 
   const path = `/work/${study.slug}`;
+  const ogImage = `/og/${study.slug}.png`;
   return {
     title: { absolute: `${study.title} — Case study` },
     description: study.intro,
@@ -40,9 +41,10 @@ export async function generateMetadata({
       siteName: "Khorn Molika",
       images: [
         {
-          url: "/og-image.png",
+          url: ogImage,
           width: 1200,
           height: 630,
+          type: "image/png",
           alt: `${study.title} — case study by Khorn Molika`,
         },
       ],
@@ -51,7 +53,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${study.title} — Case study`,
       description: study.intro,
-      images: ["/og-image.png"],
+      images: [ogImage],
     },
   };
 }
@@ -62,6 +64,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
   if (!study) notFound();
 
   const next = caseStudies[study.next.slug];
+  const ogImageUrl = `${siteConfig.siteUrl}/og/${study.slug}.png`;
   const sectionIds = study.sections.map((_, index) => `chapter-${index + 1}`);
 
   const articleJsonLd = {
@@ -69,6 +72,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
     "@type": "Article",
     headline: study.title,
     description: study.intro,
+    image: [ogImageUrl],
     author: { "@type": "Person", name: "Khorn Molika", url: siteConfig.siteUrl },
     publisher: { "@type": "Person", name: "Khorn Molika" },
     mainEntityOfPage: `${siteConfig.siteUrl}/work/${study.slug}`,
