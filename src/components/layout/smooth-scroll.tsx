@@ -69,6 +69,17 @@ export default function SmoothScroll() {
     };
   }, []);
 
+  // Recalculate scroll triggers after client-side route changes (new page height,
+  // pinned sections, headings and the footer wordmark).
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => ScrollTrigger.refresh());
+    const timer = window.setTimeout(() => ScrollTrigger.refresh(), 360);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
+    };
+  }, [pathname]);
+
   // When arriving at the home page with a hash (e.g. from a case study), wait
   // for fonts and pinned sections to settle, then land on the right offset.
   useEffect(() => {

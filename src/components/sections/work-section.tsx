@@ -10,6 +10,7 @@ import AnimatedHeading from "@/components/motion/animated-heading";
 import Parallax from "@/components/motion/parallax";
 import Reveal from "@/components/motion/reveal";
 import SpotlightCard from "@/components/SpotlightCard";
+import TiltedCard from "@/components/TiltedCard";
 import { ProjectPreview } from "@/components/previews/project-previews";
 import { Burst } from "@/components/brand/monogram";
 import { TechRow } from "@/components/brand/tech-logos";
@@ -90,7 +91,26 @@ function WorkCard({
         </div>
 
         <div className="min-w-0 flex-1">
-          <ProjectPreview variant={project.preview} className="w-full" />
+          <TiltedCard
+            autoHeight
+            containerWidth="100%"
+            className="w-full"
+            rotateAmplitude={4.5}
+            scaleOnHover={1.008}
+            perspective={1200}
+            smoothness={0.72}
+            glare={0.08}
+            glareColor="#ffe4e0"
+            shadow={0}
+            parallax={0.45}
+            radius={0}
+            showTooltip={false}
+            gyroscope={false}
+            floating={false}
+            intro={false}
+          >
+            <ProjectPreview variant={project.preview} className="w-full" />
+          </TiltedCard>
         </div>
       </div>
     </SpotlightCard>

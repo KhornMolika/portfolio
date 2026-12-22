@@ -126,6 +126,7 @@ export default function SiteHeader() {
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       if (!target || nav.offsetParent === null) {
+        gsap.killTweensOf(pill);
         gsap.set(pill, { opacity: 0 });
         return;
       }

@@ -15,7 +15,7 @@ export default function ScrollProgress() {
 
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       const bar = barRef.current;
-      const article = document.querySelector<HTMLElement>("[data-case-study]");
+      const article = document.querySelector<HTMLElement>("[data-case-study], [data-note]");
       if (!bar || !article) return;
 
       gsap.fromTo(

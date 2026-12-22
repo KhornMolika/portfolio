@@ -12,6 +12,8 @@ export default function FooterWordmark() {
         trigger="view"
         effect="rise"
         mask
+        threshold={0.01}
+        rootMargin="0px"
         delay={26}
         duration={0.95}
         staggerFrom="center"

@@ -6,6 +6,7 @@ import AnimatedHeading from "@/components/motion/animated-heading";
 import Reveal from "@/components/motion/reveal";
 import ScrollProgress from "@/components/motion/scroll-progress";
 import { ProjectPreview } from "@/components/previews/project-previews";
+import CaseStudyExplorer from "@/components/work/case-study-explorer";
 import { TornEdge } from "@/components/brand/monogram";
 import { caseStudies, caseStudyOrder, siteConfig } from "@/content/portfolio";
 import { cn } from "@/lib/utils";
@@ -163,6 +164,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 </div>
               ))}
             </dl>
+          </Reveal>
+        </div>
+
+        <div className="frame mt-12 md:mt-16">
+          <Reveal>
+            <div data-reveal>
+              <CaseStudyExplorer variant={study.preview} />
+            </div>
           </Reveal>
         </div>
 

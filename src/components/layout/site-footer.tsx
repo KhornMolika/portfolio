@@ -46,6 +46,14 @@ export default function SiteFooter() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/notes"
+                  className="text-sm text-paper/75 transition-colors hover:text-red"
+                >
+                  Notes
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -3,11 +3,14 @@ import { Archivo_Black, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/layout/smooth-scroll";
 import PageTransition from "@/components/motion/page-transition";
+import AnalyticsListener from "@/components/analytics/analytics-listener";
 import SiteHeader from "@/components/layout/site-header";
 import SiteFooter from "@/components/layout/site-footer";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { siteConfig } from "@/content/portfolio";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -160,11 +163,14 @@ export default function RootLayout({
           Skip to content
         </a>
         <SmoothScroll />
+        <AnalyticsListener />
         <PageTransition />
         <SiteHeader />
         <TooltipProvider delayDuration={120}>{children}</TooltipProvider>
         <SiteFooter />
         <Toaster position="bottom-right" />
+        <Analytics />
+        <SpeedInsights />
         <noscript>
           <style>{`.split-parent{visibility:visible!important}`}</style>
         </noscript>

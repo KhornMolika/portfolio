@@ -5,6 +5,7 @@ import { Check, Copy } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/content/portfolio";
+import { trackEvent } from "@/lib/analytics";
 
 export default function CopyEmailButton() {
   const [copied, setCopied] = useState(false);
@@ -20,6 +21,7 @@ export default function CopyEmailButton() {
     try {
       await navigator.clipboard.writeText(siteConfig.email);
       setCopied(true);
+      trackEvent("copy_email", { from: window.location.pathname });
       toast.success("Email copied", { description: siteConfig.email });
       if (timeoutRef.current) window.clearTimeout(timeoutRef.current);
       timeoutRef.current = window.setTimeout(() => setCopied(false), 2200);
