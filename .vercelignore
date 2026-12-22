@@ -1,0 +1,16 @@
+# local working files and inspection artifacts
+_work/
+.taste-skill/
+AGENTS.md
+
+# local env files
+.env*
+!.env.example
+
+# dependencies / build output
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+.DS_Store
