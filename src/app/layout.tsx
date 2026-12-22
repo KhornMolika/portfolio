@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo_Black, Space_Grotesk } from "next/font/google";
+import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/layout/smooth-scroll";
 import PageTransition from "@/components/motion/page-transition";
@@ -12,16 +12,15 @@ import { siteConfig } from "@/content/portfolio";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
-const spaceGrotesk = Space_Grotesk({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-manrope",
   display: "swap",
 });
 
-const archivoBlack = Archivo_Black({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-archivo-black",
+  variable: "--font-bricolage",
   display: "swap",
 });
 
@@ -156,7 +155,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${spaceGrotesk.variable} ${archivoBlack.variable}`}
+      className={`${manrope.variable} ${bricolage.variable}`}
     >
       <body className="paper-grid min-h-screen font-sans text-ink antialiased">
         <a href="#main-content" className="skip-link">

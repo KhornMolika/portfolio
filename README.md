@@ -130,7 +130,7 @@ The site is live on Vercel at **https://khornmolika.com**, with **https://www.kh
 
 ## Credits
 
-- Fonts: **Archivo Black** and **Space Grotesk** via `next/font/google`
+- Fonts: **Bricolage Grotesque** and **Manrope** via `next/font/google`
 - Components: [ReactBits](https://reactbits.dev) and [shadcn/ui](https://ui.shadcn.com)
 - Icons: [Lucide](https://lucide.dev), [React Icons](https://react-icons.github.io/react-icons)
 - Motion: [GSAP](https://gsap.com) and [Lenis](https://lenis.darkroom.engineering)

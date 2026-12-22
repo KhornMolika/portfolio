@@ -10,7 +10,6 @@ import SplitText from "@/components/SplitText";
 import Magnet from "@/components/Magnet";
 import Parallax from "@/components/motion/parallax";
 import { ArrowDoodle, Star4 } from "@/components/brand/monogram";
-import { TechTile } from "@/components/brand/tech-logos";
 import { Button } from "@/components/ui/button";
 import { hero, siteConfig } from "@/content/portfolio";
 import { scrollToSection } from "@/components/layout/smooth-scroll";
@@ -30,7 +29,6 @@ export default function HeroSection() {
   const photoRef = useRef<HTMLDivElement>(null);
   const tiltRef = useRef<HTMLDivElement>(null);
   const helloRef = useRef<HTMLDivElement>(null);
-  const sideRef = useRef<HTMLDivElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
   const arrowRef = useRef<HTMLDivElement>(null);
 
@@ -62,18 +60,8 @@ export default function HeroSection() {
             opacity: 0,
             duration: 0.85,
             ease: "power3.out",
-            stagger: 0.07,
+            stagger: 0.08,
             delay: 0.35,
-          });
-        }
-        if (sideRef.current) {
-          gsap.from(sideRef.current.querySelectorAll("[data-side]"), {
-            y: 22,
-            opacity: 0,
-            duration: 0.8,
-            ease: "power3.out",
-            stagger: 0.055,
-            delay: 0.45,
           });
         }
         if (arrowRef.current) {
@@ -125,8 +113,8 @@ export default function HeroSection() {
             const rect = wrap.getBoundingClientRect();
             const x = (event.clientX - rect.left) / rect.width - 0.5;
             const y = (event.clientY - rect.top) / rect.height - 0.5;
-            rotateX(-y * 8);
-            rotateY(x * 10);
+            rotateX(-y * 7);
+            rotateY(x * 9);
           };
 
           const onLeave = () => {
@@ -168,7 +156,7 @@ export default function HeroSection() {
           <p className="text-ink-soft">Phnom Penh, KH · 2026</p>
         </div>
 
-        <div className="relative mt-5 pb-2 lg:mt-7">
+        <div className="relative mt-6 pb-3 lg:mt-8">
           <Parallax
             speed={0.5}
             rotate={20}
@@ -190,21 +178,21 @@ export default function HeroSection() {
                 delay={38}
                 duration={1.05}
                 textAlign="center"
-                className="block w-full font-display text-[clamp(3.2rem,13.4vw,13rem)] leading-[0.82] font-normal tracking-[-0.055em] whitespace-nowrap text-ink uppercase"
+                className="block w-full font-display text-[clamp(3.2rem,15vw,14.6rem)] leading-[0.84] tracking-[-0.05em] whitespace-nowrap text-ink uppercase"
               />
             </span>
           </h1>
-          <p className="mt-3 text-center text-[0.76rem] font-semibold tracking-[0.1em] text-muted uppercase lg:mt-4">
+          <p className="mt-4 text-center text-[0.76rem] font-semibold tracking-[0.1em] text-muted uppercase lg:mt-5">
             Secure systems · Polished interfaces
           </p>
         </div>
       </div>
 
-      <div id="about" className="frame relative scroll-mt-24 pt-10 pb-14 lg:pt-14 lg:pb-20">
-        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-8 xl:gap-12">
+      <div id="about" className="frame relative scroll-mt-24 pt-14 pb-20 lg:pt-24 lg:pb-32">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10 xl:gap-14">
           {/* Photo card */}
-          <div ref={photoRef} className="relative order-1 lg:col-span-4">
-            <figure className="relative mx-auto w-full max-w-[320px] rotate-[-1.2deg] sm:max-w-[340px] lg:mx-0">
+          <div ref={photoRef} className="relative order-1 lg:col-span-5">
+            <figure className="relative mx-auto w-full max-w-[330px] rotate-[-1.2deg] sm:max-w-[350px] lg:mx-0 lg:max-w-[390px] xl:max-w-[460px]">
               <div
                 ref={tiltRef}
                 className="relative border-2 border-red bg-card p-3 shadow-[8px_8px_0_var(--ink)] will-change-transform"
@@ -223,7 +211,7 @@ export default function HeroSection() {
                     alt="Khorn Molika, full-stack developer at the FinTech Center of FSA"
                     fill
                     priority
-                    sizes="(min-width: 1024px) 340px, (min-width: 640px) 340px, 88vw"
+                    sizes="(min-width: 1280px) 460px, (min-width: 1024px) 390px, (min-width: 640px) 350px, 88vw"
                     className="object-contain object-bottom px-2 pt-4 drop-shadow-[0_6px_10px_rgba(17,17,16,0.12)]"
                   />
                 </div>
@@ -236,33 +224,33 @@ export default function HeroSection() {
             </figure>
           </div>
 
-          {/* HELLO */}
-          <div ref={helloRef} className="relative order-2 lg:col-span-4 lg:pt-2">
+          {/* Intro */}
+          <div ref={helloRef} className="relative order-2 lg:col-span-6 lg:col-start-7 lg:pl-4 xl:pl-8">
             <div
               ref={arrowRef}
               aria-hidden="true"
-              className="pointer-events-none absolute top-[74px] -left-[clamp(2.9rem,5.4vw,5.6rem)] hidden w-[clamp(3rem,4.8vw,4.75rem)] text-ink xl:block"
+              className="pointer-events-none absolute top-1/2 -left-[clamp(5.5rem,10.5vw,10rem)] hidden w-[clamp(4rem,5.4vw,5.75rem)] -translate-y-1/2 text-ink xl:block"
             >
               <ArrowDoodle className="w-full" />
             </div>
 
-            <h2 data-hello className="display-lg text-ink">
+            <p data-hello className="role-line role-line-red flex items-center gap-2.5">
+              <span className="inline-block size-2.5 bg-red" aria-hidden="true" />
+              {hero.roleLine}
+            </p>
+
+            <h2 data-hello className="display-lg mt-5 text-ink">
               Hello
             </h2>
 
             <p
               data-hello
-              className="mt-5 text-[clamp(1.22rem,1.75vw,1.48rem)] leading-[1.4] font-medium tracking-[-0.012em] text-ink"
+              className="mt-6 max-w-[24ch] text-[clamp(1.35rem,2.05vw,1.85rem)] leading-[1.38] font-medium tracking-[-0.015em] text-ink"
             >
               {hero.intro}
             </p>
 
-            <p data-hello className="mt-3.5 flex items-start gap-2 text-[0.88rem] leading-snug text-muted">
-              <span className="mt-[0.42rem] inline-block size-2 shrink-0 bg-red" aria-hidden="true" />
-              <span>FinTech Center of General Secretariat of FSA</span>
-            </p>
-
-            <div data-hello className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div data-hello className="mt-9 flex flex-wrap items-center gap-3.5">
               <Magnet
                 padding={44}
                 magnetStrength={5}
@@ -290,50 +278,6 @@ export default function HeroSection() {
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>
             </div>
-          </div>
-
-          {/* Skills + quick experience */}
-          <div ref={sideRef} className="order-3 lg:col-span-4 lg:pt-2">
-            <h2 data-side className="display-md text-ink">
-              Skills
-            </h2>
-
-            <div
-              data-side
-              className="mt-4 grid grid-cols-4 gap-x-3 gap-y-3 sm:max-w-md lg:max-w-none"
-            >
-              {hero.skills.map((name) => (
-                <TechTile key={name} name={name} fluid withLabel />
-              ))}
-            </div>
-
-            <h2 data-side className="display-md mt-9 text-ink">
-              Experience
-            </h2>
-
-            <ul data-side className="mt-4">
-              {hero.quickExperience.map((item, index) => (
-                <li
-                  key={item.role}
-                  className={cn(
-                    "flex items-start justify-between gap-4 py-3.5",
-                    index === 0 ? "pt-0" : "border-t border-ink/15",
-                  )}
-                >
-                  <div>
-                    <p className="text-[0.95rem] leading-snug font-semibold text-ink">
-                      {item.role}
-                    </p>
-                    <p className="mt-0.5 text-[0.85rem] leading-snug text-muted">
-                      {item.org}
-                    </p>
-                  </div>
-                  <span className="shrink-0 pt-0.5 text-[0.75rem] font-medium text-red-dark">
-                    {item.period}
-                  </span>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </div>

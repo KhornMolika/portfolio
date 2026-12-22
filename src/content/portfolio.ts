@@ -90,30 +90,8 @@ export const navItems = [
 ];
 
 export const hero = {
-  roleLine: "Full-Stack Developer · Cybersecurity Enthusiast",
+  roleLine: "Full-Stack Developer · FinTech Center of FSA",
   intro: "I build secure fintech applications, from backend services to polished interfaces.",
-  skills: [
-    "typescript",
-    "react",
-    "nestjs",
-    "django",
-    "postgresql",
-    "flutter",
-    "kubernetes",
-    "python",
-  ] satisfies TechKey[],
-  quickExperience: [
-    {
-      role: "Full-Stack Developer",
-      org: "FinTech Center of General Secretariat of FSA",
-      period: "Aug 2026 – Present",
-    },
-    {
-      role: "Full-Stack Engineering Intern",
-      org: "FinTech Center of General Secretariat of FSA",
-      period: "Mar – Jun 2026",
-    },
-  ],
 };
 
 export const toolkit = {

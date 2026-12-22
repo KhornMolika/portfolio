@@ -18,7 +18,7 @@ export default function FooterWordmark() {
         duration={0.95}
         staggerFrom="center"
         textAlign="center"
-        className="inline-block font-display text-[clamp(2.15rem,10.4vw,10.5rem)] leading-[0.8] font-normal tracking-[-0.055em] whitespace-nowrap text-paper uppercase"
+        className="inline-block font-display text-[clamp(2.15rem,10.4vw,10.5rem)] leading-[0.8] tracking-[-0.055em] whitespace-nowrap text-paper uppercase"
       />
     </p>
   );
