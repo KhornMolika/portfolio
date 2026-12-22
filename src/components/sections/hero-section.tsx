@@ -8,7 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import SplitText from "@/components/SplitText";
 import Magnet from "@/components/Magnet";
-import { ArrowDoodle, Burst, Star4 } from "@/components/brand/monogram";
+import { Star4 } from "@/components/brand/monogram";
 import { TechTile } from "@/components/brand/tech-logos";
 import { Button } from "@/components/ui/button";
 import { hero, siteConfig } from "@/content/portfolio";
@@ -22,10 +22,6 @@ const handles = [
   "-top-[7px] -right-[7px]",
   "-bottom-[7px] -left-[7px]",
   "-bottom-[7px] -right-[7px]",
-  "left-1/2 -top-[7px] -translate-x-1/2",
-  "left-1/2 -bottom-[7px] -translate-x-1/2",
-  "-left-[7px] top-1/2 -translate-y-1/2",
-  "-right-[7px] top-1/2 -translate-y-1/2",
 ];
 
 export default function HeroSection() {
@@ -34,7 +30,6 @@ export default function HeroSection() {
   const tiltRef = useRef<HTMLDivElement>(null);
   const helloRef = useRef<HTMLDivElement>(null);
   const sideRef = useRef<HTMLDivElement>(null);
-  const doodleRef = useRef<HTMLDivElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
 
   useGSAP(
@@ -79,16 +74,6 @@ export default function HeroSection() {
             delay: 0.45,
           });
         }
-        if (doodleRef.current) {
-          gsap.from(doodleRef.current, {
-            opacity: 0,
-            x: 16,
-            y: -10,
-            duration: 0.8,
-            ease: "power2.out",
-            delay: 0.8,
-          });
-        }
       });
 
       mm.add(
@@ -121,8 +106,8 @@ export default function HeroSection() {
             const rect = wrap.getBoundingClientRect();
             const x = (event.clientX - rect.left) / rect.width - 0.5;
             const y = (event.clientY - rect.top) / rect.height - 0.5;
-            rotateX(-y * 9);
-            rotateY(x * 11);
+            rotateX(-y * 8);
+            rotateY(x * 10);
           };
 
           const onLeave = () => {
@@ -155,18 +140,17 @@ export default function HeroSection() {
       <div className="frame">
         <div
           ref={topRef}
-          className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-[0.76rem] font-semibold tracking-[0.085em] text-ink uppercase"
+          className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-[0.74rem] font-semibold tracking-[0.085em] text-ink uppercase"
         >
           <p className="flex items-start gap-2">
-            <span className="mt-[0.3rem] inline-block size-2.5 shrink-0 bg-red" aria-hidden="true" />
+            <span className="mt-[0.28rem] inline-block size-2.5 shrink-0 bg-red" aria-hidden="true" />
             <span>Khorn Molika — Full-Stack Developer</span>
           </p>
           <p className="text-ink-soft">Phnom Penh, KH · 2026</p>
         </div>
 
         <div className="relative mt-5 pb-2 lg:mt-7">
-          <Burst className="absolute top-1/2 left-[2%] hidden w-10 -translate-y-1/2 rotate-12 text-ink lg:block" />
-          <Star4 className="absolute top-[12%] right-[2%] hidden w-8 text-red lg:block" />
+          <Star4 className="absolute top-[14%] right-[1.5%] hidden w-7 text-red lg:block" />
           <h1 className="relative text-center">
             <span className="sr-only">Khorn Molika — </span>
             <span aria-hidden="true" className="block">
@@ -180,21 +164,21 @@ export default function HeroSection() {
                 delay={38}
                 duration={1.05}
                 textAlign="center"
-                className="block w-full font-display text-[clamp(3.3rem,14.2vw,14rem)] leading-[0.82] font-normal tracking-[-0.055em] whitespace-nowrap text-ink uppercase"
+                className="block w-full font-display text-[clamp(3.2rem,13.4vw,13rem)] leading-[0.82] font-normal tracking-[-0.055em] whitespace-nowrap text-ink uppercase"
               />
             </span>
           </h1>
-          <p className="mt-3 text-center text-[0.78rem] font-semibold tracking-[0.1em] text-muted uppercase lg:mt-4">
+          <p className="mt-3 text-center text-[0.76rem] font-semibold tracking-[0.1em] text-muted uppercase lg:mt-4">
             Secure systems · Polished interfaces
           </p>
         </div>
       </div>
 
       <div id="about" className="frame relative scroll-mt-24 pt-10 pb-14 lg:pt-14 lg:pb-20">
-        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-7 xl:gap-10">
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-8 xl:gap-12">
           {/* Photo card */}
           <div ref={photoRef} className="relative order-1 lg:col-span-4">
-            <figure className="relative mx-auto w-full max-w-[330px] rotate-[-1.4deg] sm:max-w-[350px] lg:mx-0 lg:max-w-[350px]">
+            <figure className="relative mx-auto w-full max-w-[320px] rotate-[-1.2deg] sm:max-w-[340px] lg:mx-0">
               <div
                 ref={tiltRef}
                 className="relative border-2 border-red bg-card p-3 shadow-[8px_8px_0_var(--ink)] will-change-transform"
@@ -213,12 +197,9 @@ export default function HeroSection() {
                     alt="Khorn Molika — full-stack developer at the FinTech Center of FSA"
                     fill
                     priority
-                    sizes="(min-width: 1024px) 350px, (min-width: 640px) 350px, 90vw"
+                    sizes="(min-width: 1024px) 340px, (min-width: 640px) 340px, 88vw"
                     className="object-contain object-bottom px-2 pt-4 drop-shadow-[0_6px_10px_rgba(17,17,16,0.12)]"
                   />
-                  <span className="absolute top-3 left-3 bg-ink px-2 py-1 text-[0.66rem] font-semibold tracking-[0.08em] text-paper uppercase">
-                    Phnom Penh · KH
-                  </span>
                 </div>
 
                 <figcaption className="flex items-center justify-between gap-3 px-1 pt-3 text-[0.76rem] font-semibold text-ink">
@@ -226,40 +207,28 @@ export default function HeroSection() {
                   <span className="text-muted">Full-stack developer</span>
                 </figcaption>
               </div>
-
-              <span
-                aria-hidden="true"
-                className="paper-tape -top-4 left-1/2 -translate-x-1/2 -rotate-3"
-              />
             </figure>
-
-            <div
-              ref={doodleRef}
-              className="pointer-events-none absolute -right-2 bottom-10 hidden w-16 rotate-[18deg] text-ink lg:block xl:w-20"
-            >
-              <ArrowDoodle className="w-full" />
-            </div>
           </div>
 
           {/* HELLO */}
-          <div ref={helloRef} className="order-2 lg:col-span-4">
-            <div data-hello className="flex items-end justify-between gap-4">
-              <h2 className="display-lg text-ink">Hello</h2>
-              <Star4 className="mb-2 hidden size-7 text-red sm:block lg:hidden xl:block" />
-            </div>
+          <div ref={helloRef} className="order-2 lg:col-span-4 lg:pt-2">
+            <h2 data-hello className="display-lg text-ink">
+              Hello
+            </h2>
 
             <p
               data-hello
-              className="mt-5 text-[clamp(1.2rem,1.7vw,1.45rem)] leading-[1.4] font-medium tracking-[-0.01em] text-ink"
+              className="mt-5 text-[clamp(1.22rem,1.75vw,1.48rem)] leading-[1.4] font-medium tracking-[-0.012em] text-ink"
             >
               {hero.intro}
             </p>
 
-            <p data-hello className="mt-3 text-[0.92rem] leading-relaxed text-muted">
-              FinTech Center of General Secretariat of FSA
+            <p data-hello className="mt-3.5 flex items-start gap-2 text-[0.88rem] leading-snug text-muted">
+              <span className="mt-[0.42rem] inline-block size-2 shrink-0 bg-red" aria-hidden="true" />
+              <span>FinTech Center of General Secretariat of FSA</span>
             </p>
 
-            <div data-hello className="mt-7 flex flex-wrap items-center gap-3.5">
+            <div data-hello className="mt-8 flex flex-wrap items-center gap-3.5">
               <Magnet
                 padding={44}
                 magnetStrength={5}
@@ -290,10 +259,10 @@ export default function HeroSection() {
           </div>
 
           {/* Skills + quick experience */}
-          <div ref={sideRef} className="order-3 lg:col-span-4">
-            <div data-side className="flex items-end justify-between gap-4">
-              <h2 className="display-md text-ink">Skills</h2>
-            </div>
+          <div ref={sideRef} className="order-3 lg:col-span-4 lg:pt-2">
+            <h2 data-side className="display-md text-ink">
+              Skills
+            </h2>
 
             <div
               data-side
@@ -304,9 +273,9 @@ export default function HeroSection() {
               ))}
             </div>
 
-            <div data-side className="mt-8">
-              <h2 className="display-md text-ink">Experience</h2>
-            </div>
+            <h2 data-side className="display-md mt-9 text-ink">
+              Experience
+            </h2>
 
             <ul data-side className="mt-4">
               {hero.quickExperience.map((item, index) => (
@@ -321,9 +290,11 @@ export default function HeroSection() {
                     <p className="text-[0.95rem] leading-snug font-semibold text-ink">
                       {item.role}
                     </p>
-                    <p className="mt-0.5 text-[0.85rem] text-muted">{item.org}</p>
+                    <p className="mt-0.5 text-[0.85rem] leading-snug text-muted">
+                      {item.org}
+                    </p>
                   </div>
-                  <span className="shrink-0 pt-0.5 text-[0.76rem] font-medium text-red-dark">
+                  <span className="shrink-0 pt-0.5 text-[0.75rem] font-medium text-red-dark">
                     {item.period}
                   </span>
                 </li>

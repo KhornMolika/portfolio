@@ -16,7 +16,7 @@ The visual direction follows a paper-grid, paste-up poster concept: heavy black 
 - **Tailwind CSS v4** with CSS custom-property design tokens
 - **shadcn/ui** primitives (Button, Sheet, Tooltip, Sonner) restyled to the paper / ink / red system
 - **ReactBits** components — SplitText, ScrollReveal, SpotlightCard, Magnet
-- **GSAP + ScrollTrigger + `@gsap/react`** — masthead reveal, tech marquee, 3D photo-card tilt, torn-band parallax, pinned work rail, animated headings, footer wordmark, hide-on-scroll header and staggered section reveals
+- **GSAP + ScrollTrigger + `@gsap/react`** — masthead reveal, tech marquee, 3D photo-card tilt, torn-band parallax, pinned work rail, animated headings, footer wordmark, hide-on-scroll navbar with sliding active-section pill + scroll progress, and staggered section reveals
 - **Lenis** smooth scrolling (disabled for reduced-motion visitors)
 - **Lucide** + **React Icons (Simple Icons / Font Awesome)** for real social and technology logos
 - **Sonner** toast feedback
