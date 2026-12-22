@@ -8,7 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import SplitText from "@/components/SplitText";
 import Magnet from "@/components/Magnet";
-import { Star4 } from "@/components/brand/monogram";
+import { ArrowDoodle, Star4 } from "@/components/brand/monogram";
 import { TechTile } from "@/components/brand/tech-logos";
 import { Button } from "@/components/ui/button";
 import { hero, siteConfig } from "@/content/portfolio";
@@ -31,6 +31,7 @@ export default function HeroSection() {
   const helloRef = useRef<HTMLDivElement>(null);
   const sideRef = useRef<HTMLDivElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
+  const arrowRef = useRef<HTMLDivElement>(null);
 
   useGSAP(
     () => {
@@ -72,6 +73,23 @@ export default function HeroSection() {
             ease: "power3.out",
             stagger: 0.055,
             delay: 0.45,
+          });
+        }
+        if (arrowRef.current) {
+          const paths = arrowRef.current.querySelectorAll("path");
+          gsap.set(paths, { strokeDasharray: 1, strokeDashoffset: 1 });
+          gsap.from(arrowRef.current, {
+            opacity: 0,
+            duration: 0.3,
+            delay: 0.78,
+            ease: "power1.out",
+          });
+          gsap.to(paths, {
+            strokeDashoffset: 0,
+            duration: 0.65,
+            ease: "power2.inOut",
+            stagger: 0.12,
+            delay: 0.8,
           });
         }
       });
@@ -211,7 +229,15 @@ export default function HeroSection() {
           </div>
 
           {/* HELLO */}
-          <div ref={helloRef} className="order-2 lg:col-span-4 lg:pt-2">
+          <div ref={helloRef} className="relative order-2 lg:col-span-4 lg:pt-2">
+            <div
+              ref={arrowRef}
+              aria-hidden="true"
+              className="pointer-events-none absolute top-[74px] -left-[clamp(2.9rem,5.4vw,5.6rem)] hidden w-[clamp(3rem,4.8vw,4.75rem)] text-ink xl:block"
+            >
+              <ArrowDoodle className="w-full" />
+            </div>
+
             <h2 data-hello className="display-lg text-ink">
               Hello
             </h2>

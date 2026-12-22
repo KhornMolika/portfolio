@@ -63,23 +63,25 @@ export function TornEdge({
 export function ArrowDoodle({ className }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 92 108"
+      viewBox="0 0 100 80"
       fill="none"
       aria-hidden="true"
       className={className}
     >
       <path
-        d="M78 8c-6 28-18 50-41 71"
+        d="M92 14C66 18 40 34 24 58"
         stroke="currentColor"
-        strokeWidth="3"
+        strokeWidth="4.8"
         strokeLinecap="round"
+        pathLength={1}
       />
       <path
-        d="M19 62c7 7 13 13 18 17 7-6 15-12 24-17"
+        d="M41 45L24 58L44 64"
         stroke="currentColor"
-        strokeWidth="3"
+        strokeWidth="4.8"
         strokeLinecap="round"
         strokeLinejoin="round"
+        pathLength={1}
       />
     </svg>
   );
