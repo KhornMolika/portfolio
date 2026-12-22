@@ -79,7 +79,7 @@ export default function TornBand() {
             className="absolute inset-x-0 bottom-0 z-10 flex justify-center will-change-transform"
           >
             <Image
-              src="/images/portrait-emerald.png"
+              src="/images/portrait-avatar.png"
               alt="Khorn Molika, software developer and FinTech intern"
               width={784}
               height={842}
@@ -93,10 +93,6 @@ export default function TornBand() {
           <Burst className="absolute bottom-[25%] left-[6%] z-20 hidden w-10 text-paper md:block" />
           <Star4 className="absolute top-[22%] left-[11%] z-20 hidden w-6 text-red md:block" />
 
-          <div className="frame absolute inset-x-0 bottom-5 z-20 hidden flex-wrap items-center justify-between gap-x-6 gap-y-1 text-[0.76rem] font-semibold tracking-[0.08em] text-paper/75 uppercase lg:flex">
-            <span>Software developer / FinTech intern</span>
-            <span>Secure by default · Polished by design</span>
-          </div>
         </div>
       </div>
 

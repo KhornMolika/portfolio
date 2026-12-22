@@ -6,10 +6,12 @@ import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import AnimatedHeading from "@/components/motion/animated-heading";
 import Reveal from "@/components/motion/reveal";
 import SpotlightCard from "@/components/SpotlightCard";
 import { ProjectPreview } from "@/components/previews/project-previews";
 import { Burst } from "@/components/brand/monogram";
+import { TechRow } from "@/components/brand/tech-logos";
 import { Button } from "@/components/ui/button";
 import { archiveProjects, featuredProjects, type FeaturedProject } from "@/content/portfolio";
 import { cn } from "@/lib/utils";
@@ -25,8 +27,8 @@ function WorkCard({
 }) {
   return (
     <SpotlightCard
-      spotlightColor="rgba(255, 59, 48, 0.12)"
-      intensity={0.8}
+      spotlightColor="rgba(255, 59, 48, 0.1)"
+      intensity={0.85}
       spotlightSize={620}
       softness={0.85}
       borderGlow={0}
@@ -43,26 +45,21 @@ function WorkCard({
         className,
       )}
     >
-      <div className="relative z-[2] flex h-full flex-col gap-8 p-6 sm:p-8 xl:flex-row xl:items-center xl:gap-12 xl:p-9">
+      <div className="relative z-[2] flex h-full flex-col gap-7 p-6 sm:p-8 xl:flex-row xl:items-center xl:gap-12 xl:p-9">
         <div className="flex flex-col xl:w-[41%] xl:flex-none">
           <p className="role-line role-line-red">{project.role}</p>
-          <h3 className="display-md mt-4 max-w-[13ch] text-ink">
+          <h3 className="display-md mt-3 max-w-[13ch] text-ink">
             {project.title}
           </h3>
-          <p className="body-copy mt-5 max-w-[31rem]">{project.summary}</p>
+          <p className="mt-4 max-w-[30rem] text-[1.02rem] leading-relaxed text-ink-soft">
+            {project.summary}
+          </p>
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            {project.stack.map((tool) => (
-              <span
-                key={tool}
-                className="border-2 border-ink/20 bg-paper px-2.5 py-1 text-[0.78rem] font-medium text-ink"
-              >
-                {tool}
-              </span>
-            ))}
+          <div className="mt-6">
+            <TechRow names={project.stack} size="sm" />
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
             {project.links.map((link) =>
               link.external ? (
                 <a
@@ -93,9 +90,6 @@ function WorkCard({
 
         <div className="min-w-0 flex-1">
           <ProjectPreview variant={project.preview} className="w-full" />
-          <p className="mt-3 text-[0.78rem] text-muted">
-            Interface preview · built from features in the public repository
-          </p>
         </div>
       </div>
     </SpotlightCard>
@@ -152,17 +146,22 @@ export default function WorkSection() {
       <div className="frame pt-20 pb-10 md:pt-28">
         <Reveal>
           <div className="flex flex-col gap-7 md:flex-row md:items-end md:justify-between">
-            <div data-reveal>
-              <p className="role-line role-line-red flex items-center gap-2.5">
+            <div>
+              <p data-reveal className="role-line role-line-red flex items-center gap-2.5">
                 <span className="inline-block h-0.5 w-8 bg-red" aria-hidden="true" />
                 The work
               </p>
-              <h2 className="display-lg mt-5 max-w-[10ch]">Selected work</h2>
+              <div className="mt-5">
+                <AnimatedHeading
+                  text="Selected work"
+                  className="display-lg max-w-[10ch]"
+                  delay={30}
+                />
+              </div>
             </div>
-            <div data-reveal className="max-w-md md:pb-1.5">
+            <div data-reveal className="max-w-sm md:pb-1.5">
               <p className="body-copy">
-                Three more systems that show how I think across backend services,
-                product interfaces and the infrastructure underneath.
+                Backend services, product interfaces and the infrastructure underneath.
               </p>
               <a
                 href="https://github.com/KhornMolika?tab=repositories"
@@ -170,7 +169,7 @@ export default function WorkSection() {
                 rel="noreferrer"
                 className="link-underline mt-4 text-sm font-semibold text-ink"
               >
-                Browse all repositories
+                All repositories
                 <ArrowUpRight className="size-3.5" aria-hidden="true" />
               </a>
             </div>
@@ -199,7 +198,7 @@ export default function WorkSection() {
           <div className="frame flex items-center gap-5 text-[0.78rem] font-medium text-ink-soft">
             <span className="inline-flex items-center gap-2 whitespace-nowrap">
               <ArrowDown className="size-3.5 -rotate-90 text-red" aria-hidden="true" />
-              Keep scrolling to move through the work
+              Scroll to explore
             </span>
             <span className="h-0.5 flex-1 bg-ink/15">
               <span
@@ -207,9 +206,7 @@ export default function WorkSection() {
                 className="block h-0.5 origin-left scale-x-[0.05] bg-red"
               />
             </span>
-            <span className="hidden whitespace-nowrap sm:inline">
-              {featuredProjects.length} projects
-            </span>
+            <span className="whitespace-nowrap">{featuredProjects.length} projects</span>
           </div>
         </div>
       </div>
@@ -226,15 +223,22 @@ export default function WorkSection() {
       {/* Archive */}
       <div className="frame pb-24 md:pb-32">
         <Reveal>
-          <div
-            data-reveal
-            className="flex flex-col gap-4 border-t-2 border-ink pt-10 sm:flex-row sm:items-end sm:justify-between"
-          >
+          <div className="flex flex-col gap-4 border-t-2 border-ink pt-10 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="role-line role-line-red">Archive</p>
-              <h3 className="display-md mt-3">More from the workshop</h3>
+              <p data-reveal className="role-line role-line-red">
+                Archive
+              </p>
+              <div className="mt-3">
+                <AnimatedHeading
+                  text="More from the workshop"
+                  className="display-md max-w-[13ch]"
+                  delay={20}
+                />
+              </div>
             </div>
-            <Burst className="hidden w-14 text-ink sm:block" />
+            <span data-reveal className="hidden sm:block">
+              <Burst className="w-14 text-ink" />
+            </span>
           </div>
 
           <ul data-reveal className="mt-8 border-t-2 border-ink">
@@ -244,19 +248,19 @@ export default function WorkSection() {
                   href={project.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="group grid gap-2 border-b-2 border-ink/15 py-6 transition-colors duration-200 hover:bg-card md:grid-cols-12 md:items-baseline md:gap-6 md:px-4"
+                  className="group grid gap-3 border-b-2 border-ink/15 py-5 transition-colors duration-200 hover:bg-card md:grid-cols-12 md:items-center md:gap-5 md:px-4"
                 >
-                  <span className="font-display text-[1.35rem] leading-none tracking-[-0.03em] text-ink uppercase transition-colors group-hover:text-red-dark md:col-span-4">
+                  <span className="font-display text-[1.25rem] leading-none tracking-[-0.03em] text-ink uppercase transition-colors group-hover:text-red-dark md:col-span-4">
                     {project.title}
                   </span>
-                  <span className="text-[0.8rem] font-semibold text-red-dark md:col-span-3">
-                    {project.discipline}
-                  </span>
-                  <span className="text-[0.94rem] leading-relaxed text-ink-soft md:col-span-4">
+                  <span className="text-[0.92rem] leading-snug text-ink-soft md:col-span-5">
                     {project.summary}
                   </span>
+                  <span className="md:col-span-2">
+                    <TechRow names={project.stack} size="xs" />
+                  </span>
                   <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink md:col-span-1 md:justify-end">
-                    <span className="md:sr-only">{project.linkLabel}</span>
+                    <span className="sr-only">{project.linkLabel}</span>
                     <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
                 </a>

@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu } from "lucide-react";
+import gsap from "gsap";
 import { Monogram } from "@/components/brand/monogram";
 import { Button } from "@/components/ui/button";
 import {
@@ -22,15 +23,53 @@ import { cn } from "@/lib/utils";
 export default function SiteHeader() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const progressRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
   const isHome = pathname === "/";
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let lastY = window.scrollY;
+
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 24);
+
+      if (progressRef.current) {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+        gsap.set(progressRef.current, { scaleX: progress });
+      }
+
+      if (!headerRef.current || reduce || open) return;
+
+      if (y > 160 && y > lastY + 6) {
+        gsap.to(headerRef.current, {
+          yPercent: -115,
+          duration: 0.35,
+          ease: "power2.out",
+          overwrite: "auto",
+        });
+      } else if (y < lastY - 6 || y < 80) {
+        gsap.to(headerRef.current, {
+          yPercent: 0,
+          duration: 0.4,
+          ease: "power3.out",
+          overwrite: "auto",
+        });
+      }
+      lastY = y;
+    };
+
+    if (open) {
+      gsap.to(headerRef.current, { yPercent: 0, duration: 0.25, overwrite: "auto" });
+    }
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [pathname]);
+  }, [pathname, open]);
 
   const solid = !isHome || scrolled || open;
 
@@ -46,6 +85,7 @@ export default function SiteHeader() {
 
   return (
     <header
+      ref={headerRef}
       className={cn(
         "no-print fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-200",
         solid
@@ -170,6 +210,11 @@ export default function SiteHeader() {
           </Sheet>
         </div>
       </div>
+      <div
+        ref={progressRef}
+        aria-hidden="true"
+        className="absolute inset-x-0 -bottom-[2px] h-[2px] origin-left scale-x-0 bg-red"
+      />
     </header>
   );
 }

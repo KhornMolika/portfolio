@@ -1,26 +1,29 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Github } from "lucide-react";
 import { Burst } from "@/components/brand/monogram";
+import { TechRow, type TechKey } from "@/components/brand/tech-logos";
 import QuizDemo from "@/components/assessment/quiz-demo";
+import AnimatedHeading from "@/components/motion/animated-heading";
 import Reveal from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 
-const content = {
-  role: "FinTech Development Office · Software Development Intern",
-  title: "Assessment Service",
-  summary: "One reusable assessment engine for courses, surveys, risk checks and live quizzes.",
-  paragraphs: [
-    "I built the multi-tenant NestJS API behind a shared assessment platform: nine question types, real-time quiz sessions, AI-assisted grading, webhook events, OAuth2 client credentials and Redis-backed rate limits.",
-    "The Next.js frontend is exposed as a module-federated micro-frontend, so other products can embed authoring and delivery without rebuilding the engine.",
-  ],
-  capabilities: [
-    "9 question types with flexible scoring and partial credit",
-    "Real-time, Kahoot-style sessions over WebSockets",
-    "Provider-agnostic AI grading: Gemini, Claude, DeepSeek, Groq or Ollama",
-    "Multi-tenant isolation, OAuth2, Argon2id and Redis rate limits",
-  ],
-  stack: ["NestJS", "TypeScript", "PostgreSQL", "Redis", "Socket.IO", "Next.js", "Module Federation", "Docker"],
-};
+const summary = "One reusable engine for courses, surveys, risk checks and live quizzes.";
+const description =
+  "Multi-tenant NestJS API and Next.js admin frontend — nine question types, real-time sessions, AI grading and OAuth2 security.";
+const capabilities = [
+  "9 question types · self-paced & real-time",
+  "Socket.IO live sessions backed by Redis",
+  "OAuth2, Argon2id & multi-provider AI grading",
+];
+const stack: TechKey[] = [
+  "nestjs",
+  "typescript",
+  "postgresql",
+  "redis",
+  "socketio",
+  "nextjs",
+  "docker",
+];
 
 export default function AssessmentSection() {
   return (
@@ -35,69 +38,60 @@ export default function AssessmentSection() {
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p data-reveal className="role-line role-line-red flex items-center gap-2.5">
               <span className="inline-block size-2.5 bg-red" aria-hidden="true" />
-              Featured build · {content.role}
+              Featured build
             </p>
             <span
               data-reveal
               className="border-2 border-ink bg-card px-3 py-1.5 text-[0.76rem] font-semibold text-ink shadow-[3px_3px_0_var(--ink)]"
             >
-              Internship project
+              FinTech Development Office · Internship
             </span>
           </div>
 
-          <div className="mt-6 grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-10">
-            <h2 data-reveal className="display-lg text-ink lg:col-span-8">
-              Assessment Service
-            </h2>
+          <div className="mt-6 grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-10">
+            <div className="lg:col-span-8">
+              <AnimatedHeading
+                text="Assessment Service"
+                className="display-lg text-ink"
+                delay={30}
+              />
+            </div>
             <p
               data-reveal
-              className="text-[1.05rem] leading-relaxed font-medium text-ink-soft lg:col-span-4 lg:pb-1.5 lg:text-[1.12rem]"
+              className="text-[1.02rem] leading-relaxed font-medium text-ink-soft lg:col-span-4 lg:pb-1.5"
             >
-              {content.summary}
+              {summary}
             </p>
           </div>
           <div data-reveal className="ink-rule mt-8" />
         </Reveal>
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-12 lg:gap-10 xl:gap-14">
+        <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-10 xl:gap-14">
           <Reveal className="lg:col-span-5">
-            <div className="space-y-5">
-              {content.paragraphs.map((paragraph, index) => (
-                <p
-                  key={paragraph}
-                  data-reveal
-                  className={
-                    index === 0
-                      ? "text-[clamp(1.08rem,1.4vw,1.3rem)] leading-[1.55] font-medium text-ink"
-                      : "body-copy"
-                  }
-                >
-                  {paragraph}
-                </p>
-              ))}
-            </div>
+            <p
+              data-reveal
+              className="text-[clamp(1.08rem,1.4vw,1.28rem)] leading-[1.55] font-medium text-ink"
+            >
+              {description}
+            </p>
 
-            <ul data-reveal className="article-list mt-8">
-              {content.capabilities.map((capability) => (
-                <li key={capability}>{capability}</li>
+            <ul data-reveal className="mt-6 grid gap-3">
+              {capabilities.map((capability) => (
+                <li key={capability} className="flex items-start gap-3 text-[0.96rem] leading-snug text-ink-soft">
+                  <span className="mt-[0.42rem] inline-block size-2.5 shrink-0 bg-red" aria-hidden="true" />
+                  <span>{capability}</span>
+                </li>
               ))}
             </ul>
 
-            <div data-reveal className="mt-8 flex flex-wrap gap-2">
-              {content.stack.map((tool) => (
-                <span
-                  key={tool}
-                  className="border-2 border-ink bg-card px-2.5 py-1 text-[0.78rem] font-medium text-ink shadow-[2px_2px_0_var(--ink)]"
-                >
-                  {tool}
-                </span>
-              ))}
+            <div data-reveal className="mt-7">
+              <TechRow names={stack} size="sm" />
             </div>
 
-            <div data-reveal className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
+            <div data-reveal className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Button asChild size="lg" className="shadow-[4px_4px_0_var(--red)]">
                 <Link href="/work/assessment-service">
-                  Read the case study
+                  Read case study
                   <ArrowRight className="size-4" />
                 </Link>
               </Button>
@@ -111,27 +105,15 @@ export default function AssessmentSection() {
                 API repository
                 <ArrowUpRight className="size-3.5" aria-hidden="true" />
               </a>
-              <a
-                href="https://github.com/KhornMolika/assessment-service"
-                target="_blank"
-                rel="noreferrer"
-                className="link-underline text-sm text-ink-soft"
-              >
-                Frontend repository
-                <ArrowUpRight className="size-3.5" aria-hidden="true" />
-              </a>
             </div>
           </Reveal>
 
           <Reveal className="lg:col-span-7" delay={0.08}>
             <div data-reveal>
               <QuizDemo />
-              <p className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[0.8rem] text-muted">
-                <span>
-                  Interface preview · built from the service&apos;s real question types,
-                  auth model and realtime stack.
-                </span>
-                <span className="font-semibold text-red-dark">Interactive</span>
+              <p className="mt-4 flex items-center justify-between gap-2 text-[0.8rem] text-muted">
+                <span>Live preview · built from the real question types</span>
+                <span className="font-semibold text-red-dark">Try it</span>
               </p>
             </div>
           </Reveal>

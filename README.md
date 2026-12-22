@@ -16,9 +16,10 @@ The visual direction follows a paper-grid, paste-up poster concept: heavy black 
 - **Tailwind CSS v4** with CSS custom-property design tokens
 - **shadcn/ui** primitives (Button, Sheet, Tooltip, Sonner) restyled to the paper / ink / red system
 - **ReactBits** components — SplitText, ScrollReveal, SpotlightCard, Magnet
-- **GSAP + ScrollTrigger + `@gsap/react`** — masthead reveal, torn-band parallax, pinned work rail, staggered section reveals
+- **GSAP + ScrollTrigger + `@gsap/react`** — masthead reveal, tech marquee, 3D photo-card tilt, torn-band parallax, pinned work rail, animated headings, footer wordmark, hide-on-scroll header and staggered section reveals
 - **Lenis** smooth scrolling (disabled for reduced-motion visitors)
-- **Lucide** icons and **Sonner** toast feedback
+- **Lucide** + **React Icons (Simple Icons / Font Awesome)** for real social and technology logos
+- **Sonner** toast feedback
 
 ## Pages
 
@@ -67,7 +68,8 @@ All copy and structured content lives in [`src/content/portfolio.ts`](src/conten
 
 Assets:
 
-- `public/images/portrait-emerald.png` — transparent cutout used in the framed photo card and torn band
+- `public/images/portrait-avatar.png` — clean transparent cutout of the real photo, used in the framed photo card and torn band
+- `public/images/avatar-head.png` — square head-and-shoulders crop used as the contact-card avatar
 - `public/Khorn-Molika-Resume.pdf` — one-page public résumé (referee contacts removed)
 - `public/og-image.png` — 1200×630 social preview
 - `public/favicon.svg` — KM. mark
@@ -100,7 +102,7 @@ src/
 - Project descriptions use only information already public in Khorn Molika's repositories or stated in her résumé.
 - Assessment Service and FSA Super App are labelled as FinTech Development Office / internship work; Hotel Reservation System and Smart Pet Feeder are labelled as team or university group projects. Older or mostly third-party repositories are not presented as personal work.
 - Interface previews are illustrative UI stills built in code from documented project features — they are not represented as production screenshots, and they contain no invented user counts or performance metrics.
-- The portrait uses the real photograph: background removed, clothing recoloured in emerald, placed on a generated backdrop in project revisions and finally on the paper-grid card and torn band. Her face, glasses and hair are unchanged from the original photo.
+- The portrait uses the real photograph as provided: background removed, original outfit retained, and placed on the paper-grid card, torn band and contact-card avatar. Her face, glasses and hair are unchanged from the original photo.
 
 ## Deployment
 

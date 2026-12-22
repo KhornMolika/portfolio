@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Github } from "lucide-react";
+import AnimatedHeading from "@/components/motion/animated-heading";
 import Reveal from "@/components/motion/reveal";
 import ScrollProgress from "@/components/motion/scroll-progress";
 import { ProjectPreview } from "@/components/previews/project-previews";
@@ -227,12 +228,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   )}
                 >
                   <section id={sectionIds[index]}>
-                    <h2
-                      data-reveal
+                    <AnimatedHeading
+                      text={section.heading}
                       className="display-md max-w-[15ch] text-ink"
-                    >
-                      {section.heading}
-                    </h2>
+                      delay={24}
+                    />
 
                     {section.paragraphs ? (
                       <div data-reveal className="article-copy mt-5 max-w-3xl">
