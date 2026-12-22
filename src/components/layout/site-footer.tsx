@@ -20,7 +20,7 @@ export default function SiteFooter() {
               </span>
             </Link>
             <p className="mt-4 max-w-xs text-[0.95rem] leading-relaxed text-paper/65">
-              Software developer &amp; FinTech intern in Phnom Penh.
+              Full-stack developer at the FinTech Center of the General Secretariat of FSA.
             </p>
             <a
               href={`mailto:${siteConfig.email}`}

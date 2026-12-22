@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Khorn Molika — Software Developer & FinTech Intern",
+    name: "Khorn Molika — Full-Stack Developer",
     short_name: "Khorn Molika",
     description:
-      "Portfolio of Khorn Molika, a software developer and FinTech intern in Phnom Penh.",
+      "Portfolio of Khorn Molika, a full-stack developer at the FinTech Center of the General Secretariat of FSA.",
     start_url: "/",
     display: "standalone",
     background_color: "#f2f0ea",

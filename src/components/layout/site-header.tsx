@@ -105,7 +105,7 @@ export default function SiteHeader() {
           <span className="hidden text-[0.86rem] leading-tight sm:block">
             <span className="block font-semibold text-ink">Khorn Molika</span>
             <span className="block text-[0.76rem] text-muted">
-              Software developer
+              Full-Stack Developer
             </span>
           </span>
         </Link>
@@ -160,7 +160,7 @@ export default function SiteHeader() {
                   </SheetTitle>
                 </div>
                 <SheetDescription className="text-sm leading-relaxed text-muted">
-                  Software developer &amp; FinTech intern in Phnom Penh.
+                  Full-stack developer at the FinTech Center of FSA.
                 </SheetDescription>
               </SheetHeader>
 

@@ -21,7 +21,7 @@ const archivoBlack = Archivo_Black({
   display: "swap",
 });
 
-const title = "Khorn Molika — Software Developer & FinTech Intern";
+const title = "Khorn Molika — Full-Stack Developer";
 const ogImage = "/og-image.png";
 
 export const metadata: Metadata = {
@@ -33,13 +33,15 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     "Khorn Molika",
-    "software developer",
-    "FinTech intern",
     "full-stack developer",
+    "FinTech Center",
+    "General Secretariat of FSA",
+    "cybersecurity",
     "NestJS",
-    "Django",
+    "Spring Boot",
+    "Java",
+    "Next.js",
     "React",
-    "Flutter",
     "Phnom Penh",
     "Cambodia",
   ],
@@ -59,7 +61,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Khorn Molika — software developer and FinTech intern in Phnom Penh",
+        alt: "Khorn Molika — full-stack developer at the FinTech Center of FSA in Phnom Penh",
       },
     ],
   },
@@ -100,7 +102,7 @@ const personJsonLd = {
   url: siteConfig.siteUrl,
   image: `${siteConfig.siteUrl}/og-image.png`,
   email: `mailto:${siteConfig.email}`,
-  jobTitle: "Software Developer & FinTech Intern",
+  jobTitle: "Full-Stack Developer",
   description: siteConfig.description,
   address: {
     "@type": "PostalAddress",
@@ -110,6 +112,7 @@ const personJsonLd = {
   alumniOf: [
     { "@type": "CollegeOrUniversity", name: "ACLEDA University of Business" },
     { "@type": "EducationalOrganization", name: "TUX Global Institute" },
+    { "@type": "Organization", name: "LetsDefend" },
     {
       "@type": "EducationalOrganization",
       name: "Institute of Science and Technology Advanced Development (ISTAD)",
@@ -117,19 +120,23 @@ const personJsonLd = {
   ],
   worksFor: {
     "@type": "Organization",
-    name: "FinTech Development Office",
+    name: "FinTech Center of the General Secretariat of FSA",
   },
   sameAs: [siteConfig.github, siteConfig.linkedin],
   knowsAbout: [
     "Software Engineering",
     "Backend Development",
     "NestJS",
+    "Java",
+    "Spring Boot",
     "Django",
     "React",
+    "Next.js",
     "Flutter",
     "PostgreSQL",
     "Kubernetes",
-    "Cyber Security",
+    "Application Security",
+    "FinTech",
   ],
 };
 

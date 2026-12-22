@@ -70,15 +70,15 @@ export type CaseStudy = {
 export const siteConfig = {
   name: "Khorn Molika",
   initials: "KM",
-  role: "Software developer & FinTech intern",
+  role: "Full-Stack Developer · FinTech Center of FSA",
   location: "Phnom Penh, Cambodia",
   email: "molikakhorn71@gmail.com",
   github: "https://github.com/KhornMolika",
-  linkedin: "https://linkedin.com/in/khornmolika",
+  linkedin: "https://www.linkedin.com/in/molika-khorn-458811368/",
   resume: "/Khorn-Molika-Resume.pdf",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://khornmolika.com",
   description:
-    "Khorn Molika is a software developer and FinTech intern in Phnom Penh, building secure backend systems and interfaces that feel effortless.",
+    "Khorn Molika is a full-stack developer at the FinTech Center of the General Secretariat of FSA in Phnom Penh, building secure financial technology applications.",
 };
 
 export const navItems = [
@@ -90,8 +90,8 @@ export const navItems = [
 ];
 
 export const hero = {
-  roleLine: "Software developer · FinTech intern",
-  intro: "I build secure backend systems and interfaces that feel effortless.",
+  roleLine: "Full-Stack Developer · Cybersecurity Enthusiast",
+  intro: "I build secure fintech applications — from backend services to polished interfaces.",
   skills: [
     "typescript",
     "react",
@@ -104,14 +104,14 @@ export const hero = {
   ] satisfies TechKey[],
   quickExperience: [
     {
-      role: "Software Development Intern",
-      org: "FinTech Development Office",
-      period: "Internship",
+      role: "Full-Stack Developer",
+      org: "FinTech Center of General Secretariat of FSA",
+      period: "Aug 2026 – Present",
     },
     {
-      role: "Volunteer Field Team",
-      org: "ABU ROBOCON",
-      period: "2023",
+      role: "Full-Stack Engineering Intern",
+      org: "FinTech Center of General Secretariat of FSA",
+      period: "Mar – Jun 2026",
     },
   ],
 };
@@ -124,6 +124,7 @@ export const toolkit = {
     "django",
     "postgresql",
     "mysql",
+    "java",
     "python",
     "flutter",
     "kotlin",
@@ -133,6 +134,7 @@ export const toolkit = {
     "redis",
     "fastapi",
     "spring",
+    "githubactions",
     "mqtt",
   ] satisfies TechKey[],
 };
@@ -141,7 +143,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     slug: "fsa-super-app",
     title: "FSA Super App Platform",
-    role: "Proof of concept",
+    role: "FinTech Center of FSA · Proof of concept",
     summary: "Validates, builds and ships third-party mini apps inside a super-app ecosystem.",
     stack: ["nestjs", "nextjs", "flutter", "postgresql", "jenkins", "docker"],
     links: [
@@ -213,10 +215,16 @@ export const archiveProjects: ArchiveProject[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Software Development Intern",
-    organization: "FinTech Development Office",
-    period: "Internship",
-    description: "Building a reusable assessment service for learning, risk checks and live quizzes.",
+    role: "Full-Stack Developer",
+    organization: "FinTech Center of General Secretariat of FSA",
+    period: "Aug 2026 – Present",
+    description: "Building secure fintech applications and Super App mini-app integrations across frontend and backend.",
+  },
+  {
+    role: "Full-Stack Engineering Intern",
+    organization: "FinTech Center of General Secretariat of FSA",
+    period: "Mar 2026 – Jun 2026",
+    description: "Built the reusable Assessment Service API and its Next.js admin frontend.",
   },
   {
     role: "Volunteer Field Team",
@@ -241,7 +249,7 @@ export const education: EducationItem[] = [
   {
     qualification: "Associate Degree of Cyber Security",
     institution: "TUX Global Institute",
-    period: "2025 – 2027",
+    period: "2025 – 2026",
   },
   {
     qualification: "IT Foundation",
@@ -255,13 +263,18 @@ export const education: EducationItem[] = [
     period: "2016 – 2023",
     note: "Graduated with Grade A",
   },
+  {
+    qualification: "SOC Member",
+    institution: "LetsDefend",
+    period: "Nov 2025",
+  },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
     title: "Backend & APIs",
     line: "Secure services, clean contracts and real-time transport.",
-    tools: ["NestJS", "Django", "FastAPI", "Spring Boot", "PHP"],
+    tools: ["Java", "Spring Boot", "NestJS", "Django", "FastAPI", "PHP"],
   },
   {
     title: "Frontend & Mobile",
@@ -282,20 +295,20 @@ export const skillGroups: SkillGroup[] = [
 
 export const contact = {
   heading: "Let's build something good.",
-  copy: "Have a role or product in mind? Tell me what you're building.",
+  copy: "Have a product or project in mind? Tell me what you're building.",
   emailSubject: "Hello Molika — portfolio enquiry",
-  availability: "Internships · junior roles · collaborations",
+  availability: "Open to thoughtful collaborations",
 };
 
 export const caseStudies: Record<string, CaseStudy> = {
   "assessment-service": {
     slug: "assessment-service",
-    label: "FinTech Development Office · Software Development Intern",
+    label: "FinTech Center of General Secretariat of FSA · Full-Stack Engineering Intern",
     title: "Assessment Service",
     intro:
       "A reusable, multi-tenant assessment engine for e-learning, surveys, risk checks and live quizzes.",
     meta: [
-      { label: "Role", value: "Software Development Intern — API, frontend and integration" },
+      { label: "Role", value: "Full-Stack Engineering Intern — API, frontend and integration" },
       { label: "Core stack", value: "NestJS · PostgreSQL · Redis · Socket.IO · Next.js" },
       { label: "Focus", value: "Multi-tenancy, live sessions and AI-assisted grading" },
     ],
@@ -309,7 +322,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "The brief",
         paragraphs: [
-          "The FinTech Development Office needed one assessment capability that multiple products could reuse. Rebuilding question authoring, delivery and grading in every product would have duplicated logic and weakened security.",
+          "The FinTech Center of the General Secretariat of FSA needed one assessment capability that multiple products could reuse. Rebuilding question authoring, delivery and grading in every product would have duplicated logic and weakened security.",
           "I designed and built the reusable microservice and its admin frontend, exposed as a module-federated micro-frontend so host products can embed it as a remote module.",
         ],
       },
@@ -341,12 +354,12 @@ export const caseStudies: Record<string, CaseStudy> = {
   },
   "fsa-super-app": {
     slug: "fsa-super-app",
-    label: "Proof of concept · Enterprise mini-app platform",
+    label: "FinTech Center of General Secretariat of FSA · Full-Stack Developer",
     title: "FSA Super App Platform",
     intro:
       "A proof of concept for governing, validating, building and releasing third-party mini apps inside one super-app ecosystem.",
     meta: [
-      { label: "Role", value: "Builder — gateway, backoffice and release pipeline" },
+      { label: "Role", value: "Full-Stack Developer — gateway, backoffice and release pipeline" },
       { label: "Core stack", value: "NestJS · Next.js 16 · Flutter · PostgreSQL · Jenkins · Nexus" },
       { label: "Status", value: "Proof of concept with containerised local deployment" },
     ],
@@ -358,7 +371,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "The brief",
         paragraphs: [
-          "Super apps become more useful when partners can publish mini apps inside them — but open distribution creates risk. How do you validate third-party code, build it safely, test it on real devices and release it without turning the platform team into a manual gatekeeper?",
+          "The FinTech Center's Super App ecosystem lets partners publish mini apps — but open distribution creates risk. How do you validate third-party code, build it safely, test it on real devices and release it without turning the platform team into a manual gatekeeper?",
           "The platform explores one answer: a governed lifecycle that moves a partner's mini app from registration and submission through validation, automated builds and controlled distribution.",
         ],
       },
@@ -370,6 +383,7 @@ export const caseStudies: Record<string, CaseStudy> = {
           "Jenkins integration that triggers validation and multi-architecture Android test builds, with Fastlane producing an arm64-v8a APK.",
           "Sonatype Nexus repositories separating test builds from releases, plus webhook callbacks that advance the lifecycle.",
           "Streaming APK download for physical devices and a Flutter runtime exploring biometrics, geolocation and camera bridge capabilities.",
+          "Research into architectures that let mini apps be developed, tested and released more independently from the main Super App.",
         ],
       },
       {

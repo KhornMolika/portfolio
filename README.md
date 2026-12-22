@@ -1,6 +1,6 @@
 # Khorn Molika — Portfolio
 
-Editorial portfolio for **Khorn Molika**, a software developer and FinTech intern based in Phnom Penh, Cambodia.
+Editorial portfolio for **Khorn Molika**, a full-stack developer at the FinTech Center of the General Secretariat of FSA in Phnom Penh, Cambodia.
 
 The visual direction follows a paper-grid, paste-up poster concept: heavy black display type, red marker accents, framed cutout photography, torn-paper bands, coloured tool tiles and bold interface previews built in code from real project features.
 
@@ -99,8 +99,9 @@ src/
 
 ## Content notes
 
-- Project descriptions use only information already public in Khorn Molika's repositories or stated in her résumé.
-- Assessment Service and FSA Super App are labelled as FinTech Development Office / internship work; Hotel Reservation System and Smart Pet Feeder are labelled as team or university group projects. Older or mostly third-party repositories are not presented as personal work.
+- Project descriptions use only information already public in Khorn Molika's repositories, her résumé, or her public LinkedIn profile (`linkedin.com/in/molika-khorn-458811368`).
+- Assessment Service and FSA Super App are labelled as FinTech Center of the General Secretariat of FSA work (Full-Stack Engineering Intern and Full-Stack Developer respectively); Hotel Reservation System and Smart Pet Feeder are labelled as team or university group projects. Older or mostly third-party repositories are not presented as personal work.
+- Current role, employment dates, education dates and the LetsDefend SOC membership were cross-checked against her public LinkedIn profile in December 2026.
 - Interface previews are illustrative UI stills built in code from documented project features — they are not represented as production screenshots, and they contain no invented user counts or performance metrics.
 - The portrait uses the real photograph as provided: background removed, original outfit retained, and placed on the paper-grid card, torn band and contact-card avatar. Her face, glasses and hair are unchanged from the original photo.
 

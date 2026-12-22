@@ -7,6 +7,7 @@ import {
   SiFastapi,
   SiFirebase,
   SiFlutter,
+  SiGithubactions,
   SiGithub,
   SiJenkins,
   SiKotlin,
@@ -26,6 +27,7 @@ import {
   SiTerraform,
   SiTypescript,
 } from "react-icons/si";
+import { FaJava } from "react-icons/fa6";
 import { cn } from "@/lib/utils";
 
 type LogoSpec = {
@@ -43,6 +45,7 @@ export const TECHNOLOGIES = {
   dart: { label: "Dart", icon: SiDart, bg: "bg-[#0175c2]", fg: "text-white" },
   postgresql: { label: "PostgreSQL", icon: SiPostgresql, bg: "bg-[#336791]", fg: "text-white" },
   mysql: { label: "MySQL", icon: SiMysql, bg: "bg-[#00618a]", fg: "text-white" },
+  java: { label: "Java", icon: FaJava, bg: "bg-[#f89820]", fg: "text-ink" },
   flutter: { label: "Flutter", icon: SiFlutter, bg: "bg-[#02569b]", fg: "text-white" },
   kubernetes: { label: "Kubernetes", icon: SiKubernetes, bg: "bg-[#326ce5]", fg: "text-white" },
   python: { label: "Python", icon: SiPython, bg: "bg-[#1e3a5f]", fg: "text-[#ffd43b]" },
@@ -57,6 +60,7 @@ export const TECHNOLOGIES = {
   fastapi: { label: "FastAPI", icon: SiFastapi, bg: "bg-[#00796b]", fg: "text-white" },
   firebase: { label: "Firebase", icon: SiFirebase, bg: "bg-[#ffca28]", fg: "text-ink" },
   php: { label: "PHP", icon: SiPhp, bg: "bg-[#6c71ad]", fg: "text-white" },
+  githubactions: { label: "GitHub Actions", icon: SiGithubactions, bg: "bg-[#24292f]", fg: "text-[#7ee787]" },
   mqtt: { label: "MQTT", icon: SiMqtt, bg: "bg-[#5c0a66]", fg: "text-white" },
   esp32: { label: "ESP32", icon: SiEspressif, bg: "bg-[#d9362b]", fg: "text-white" },
   tailwind: { label: "Tailwind CSS", icon: SiTailwindcss, bg: "bg-[#0b84b8]", fg: "text-white" },

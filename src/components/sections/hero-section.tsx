@@ -159,7 +159,7 @@ export default function HeroSection() {
         >
           <p className="flex items-start gap-2">
             <span className="mt-[0.3rem] inline-block size-2.5 shrink-0 bg-red" aria-hidden="true" />
-            <span>Khorn Molika — Software developer / FinTech intern</span>
+            <span>Khorn Molika — Full-Stack Developer</span>
           </p>
           <p className="text-ink-soft">Phnom Penh, KH · 2026</p>
         </div>
@@ -210,7 +210,7 @@ export default function HeroSection() {
                 <div className="relative aspect-[4/5] overflow-hidden border border-ink/10 bg-[#dedad0]">
                   <Image
                     src="/images/portrait-avatar.png"
-                    alt="Khorn Molika — software developer and FinTech intern"
+                    alt="Khorn Molika — full-stack developer at the FinTech Center of FSA"
                     fill
                     priority
                     sizes="(min-width: 1024px) 350px, (min-width: 640px) 350px, 90vw"
@@ -223,7 +223,7 @@ export default function HeroSection() {
 
                 <figcaption className="flex items-center justify-between gap-3 px-1 pt-3 text-[0.76rem] font-semibold text-ink">
                   <span>Khorn Molika</span>
-                  <span className="text-muted">Software developer</span>
+                  <span className="text-muted">Full-stack developer</span>
                 </figcaption>
               </div>
 
@@ -256,7 +256,7 @@ export default function HeroSection() {
             </p>
 
             <p data-hello className="mt-3 text-[0.92rem] leading-relaxed text-muted">
-              FinTech Development Office · ACLEDA University of Business
+              FinTech Center of General Secretariat of FSA
             </p>
 
             <div data-hello className="mt-7 flex flex-wrap items-center gap-3.5">

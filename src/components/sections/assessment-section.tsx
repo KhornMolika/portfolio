@@ -44,7 +44,7 @@ export default function AssessmentSection() {
               data-reveal
               className="border-2 border-ink bg-card px-3 py-1.5 text-[0.76rem] font-semibold text-ink shadow-[3px_3px_0_var(--ink)]"
             >
-              FinTech Development Office · Internship
+              FinTech Center of FSA · Full-Stack Engineering Intern
             </span>
           </div>
 

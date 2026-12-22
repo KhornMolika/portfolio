@@ -80,7 +80,7 @@ export default function TornBand() {
           >
             <Image
               src="/images/portrait-avatar.png"
-              alt="Khorn Molika, software developer and FinTech intern"
+              alt="Khorn Molika, full-stack developer at the FinTech Center of FSA"
               width={784}
               height={842}
               sizes="(min-width: 768px) 620px, 92vw"

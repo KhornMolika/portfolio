@@ -37,7 +37,7 @@ export default function ToolkitSection() {
         <Reveal className="mt-11">
           <div
             data-reveal
-            className="grid grid-cols-4 gap-x-4 gap-y-5 sm:grid-cols-6 lg:grid-cols-8"
+            className="grid grid-cols-3 gap-x-4 gap-y-5 sm:grid-cols-6 lg:grid-cols-9"
           >
             {toolkit.technologies.map((name) => (
               <TechTile key={name} name={name} fluid withLabel />
