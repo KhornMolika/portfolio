@@ -106,9 +106,18 @@ src/
 
 The site is deployed on Vercel at **khornmolika.com** (primary) with `www.khornmolika.com` redirected to the apex domain.
 
+- Vercel project: `khornmolika-portfolio` (scope `porkeats-projects`)
 - Production env: `NEXT_PUBLIC_SITE_URL=https://khornmolika.com`
-- Deploy: `vercel --prod` (or connect the GitHub repo for automatic production deployments)
-- DNS: domain nameservers / records are managed at Name.com; point them to the records shown by Vercel for the `khornmolika-portfolio` project.
+- Deploy: `vercel --prod` from this folder
+- **DNS (Name.com):** the domain is still on Name.com nameservers. Either replace the parking A records with the Vercel targets below, or switch nameservers to `ns1.vercel-dns.com` and `ns2.vercel-dns.com`:
+
+  | Type | Host | Value |
+  | --- | --- | --- |
+  | A | `@` | `76.76.21.21` |
+  | A | `www` | `76.76.21.21` |
+
+  Remove the old parking record (`91.195.240.94`) and any conflicting A/AAAA/CNAME records. Vercel then verifies the domain and issues SSL automatically.
+- Automatic deployments on push require connecting `KhornMolika/portfolio` inside the Vercel project's Git settings (the CLI account `sengporkeat` could not access the GitHub repo directly). Until then, deploy with `vercel --prod`.
 
 ## Credits
 
