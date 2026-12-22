@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo_Black, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/layout/smooth-scroll";
+import PageTransition from "@/components/motion/page-transition";
 import SiteHeader from "@/components/layout/site-header";
 import SiteFooter from "@/components/layout/site-footer";
 import { Toaster } from "@/components/ui/sonner";
@@ -155,6 +156,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SmoothScroll />
+        <PageTransition />
         <SiteHeader />
         <TooltipProvider delayDuration={120}>{children}</TooltipProvider>
         <SiteFooter />

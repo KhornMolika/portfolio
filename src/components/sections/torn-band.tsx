@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { Burst, Star4, TornEdge } from "@/components/brand/monogram";
+import Parallax from "@/components/motion/parallax";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -22,10 +23,10 @@ export default function TornBand() {
         if (portraitRef.current) {
           gsap.fromTo(
             portraitRef.current,
-            { yPercent: 9, scale: 0.97 },
+            { yPercent: 12, scale: 0.96 },
             {
-              yPercent: 0,
-              scale: 1,
+              yPercent: -3,
+              scale: 1.02,
               ease: "none",
               scrollTrigger: {
                 trigger: root.current,
@@ -39,9 +40,9 @@ export default function TornBand() {
         if (wordRef.current) {
           gsap.fromTo(
             wordRef.current,
-            { xPercent: -3 },
+            { xPercent: -4 },
             {
-              xPercent: 3,
+              xPercent: 4,
               ease: "none",
               scrollTrigger: {
                 trigger: root.current,
@@ -88,10 +89,34 @@ export default function TornBand() {
             />
           </div>
 
-          <Burst className="absolute top-[19%] right-[7%] z-20 hidden w-14 text-paper md:block md:w-16" />
-          <Star4 className="absolute top-[34%] right-[15%] z-20 hidden w-7 text-red md:block" />
-          <Burst className="absolute bottom-[25%] left-[6%] z-20 hidden w-10 text-paper md:block" />
-          <Star4 className="absolute top-[22%] left-[11%] z-20 hidden w-6 text-red md:block" />
+          <Parallax
+            speed={0.45}
+            rotate={22}
+            className="pointer-events-none absolute top-[19%] right-[7%] z-20 hidden md:block"
+          >
+            <Burst className="w-14 text-paper md:w-16" />
+          </Parallax>
+          <Parallax
+            speed={0.65}
+            rotate={28}
+            className="pointer-events-none absolute top-[34%] right-[15%] z-20 hidden md:block"
+          >
+            <Star4 className="w-7 text-red" />
+          </Parallax>
+          <Parallax
+            speed={0.35}
+            rotate={-18}
+            className="pointer-events-none absolute bottom-[25%] left-[6%] z-20 hidden md:block"
+          >
+            <Burst className="w-10 text-paper" />
+          </Parallax>
+          <Parallax
+            speed={0.55}
+            rotate={-24}
+            className="pointer-events-none absolute top-[22%] left-[11%] z-20 hidden md:block"
+          >
+            <Star4 className="w-6 text-red" />
+          </Parallax>
 
         </div>
       </div>

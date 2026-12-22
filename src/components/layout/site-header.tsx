@@ -35,6 +35,11 @@ export default function SiteHeader() {
   const isHome = pathname === "/";
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let lastY = window.scrollY;
 

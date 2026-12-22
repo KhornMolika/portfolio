@@ -4,6 +4,7 @@ import { Burst } from "@/components/brand/monogram";
 import { TechRow, type TechKey } from "@/components/brand/tech-logos";
 import QuizDemo from "@/components/assessment/quiz-demo";
 import AnimatedHeading from "@/components/motion/animated-heading";
+import Parallax from "@/components/motion/parallax";
 import Reveal from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 
@@ -31,7 +32,13 @@ export default function AssessmentSection() {
       id="work"
       className="relative scroll-mt-20 overflow-hidden border-t-2 border-ink bg-paper text-ink"
     >
-      <Burst className="pointer-events-none absolute top-16 right-[4%] hidden w-24 text-ink/10 lg:block" />
+      <Parallax
+        speed={0.35}
+        rotate={22}
+        className="pointer-events-none absolute top-16 right-[4%] hidden lg:block"
+      >
+        <Burst className="w-24 text-ink/10" />
+      </Parallax>
 
       <div className="frame section-pad relative">
         <Reveal>

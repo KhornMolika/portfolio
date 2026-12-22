@@ -5,6 +5,7 @@ import Reveal from "@/components/motion/reveal";
 import CopyEmailButton from "@/components/contact/copy-email-button";
 import { Burst } from "@/components/brand/monogram";
 import AnimatedHeading from "@/components/motion/animated-heading";
+import Parallax from "@/components/motion/parallax";
 import { Button } from "@/components/ui/button";
 import { contact, siteConfig } from "@/content/portfolio";
 
@@ -16,7 +17,13 @@ export default function ContactSection() {
       id="contact"
       className="relative scroll-mt-20 overflow-hidden border-t-2 border-ink bg-paper text-ink"
     >
-      <Burst className="pointer-events-none absolute top-20 left-[46%] hidden w-20 rotate-12 text-red lg:block" />
+      <Parallax
+        speed={0.38}
+        rotate={24}
+        className="pointer-events-none absolute top-20 left-[46%] hidden lg:block"
+      >
+        <Burst className="w-20 text-red" />
+      </Parallax>
 
       <div className="frame section-pad relative">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-10 xl:gap-16">

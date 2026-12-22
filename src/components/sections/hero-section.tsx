@@ -8,6 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import SplitText from "@/components/SplitText";
 import Magnet from "@/components/Magnet";
+import Parallax from "@/components/motion/parallax";
 import { ArrowDoodle, Star4 } from "@/components/brand/monogram";
 import { TechTile } from "@/components/brand/tech-logos";
 import { Button } from "@/components/ui/button";
@@ -168,7 +169,14 @@ export default function HeroSection() {
         </div>
 
         <div className="relative mt-5 pb-2 lg:mt-7">
-          <Star4 className="absolute top-[14%] right-[1.5%] hidden w-7 text-red lg:block" />
+          <Parallax
+            speed={0.5}
+            rotate={20}
+            scale={0.05}
+            className="pointer-events-none absolute top-[14%] right-[1.5%] hidden lg:block"
+          >
+            <Star4 className="w-7 text-red" />
+          </Parallax>
           <h1 className="relative text-center">
             <span className="sr-only">Khorn Molika — </span>
             <span aria-hidden="true" className="block">

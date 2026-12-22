@@ -1,6 +1,7 @@
 import { Star4 } from "@/components/brand/monogram";
 import { TechTile } from "@/components/brand/tech-logos";
 import AnimatedHeading from "@/components/motion/animated-heading";
+import Parallax from "@/components/motion/parallax";
 import Reveal from "@/components/motion/reveal";
 import { skillGroups, toolkit } from "@/content/portfolio";
 
@@ -10,7 +11,14 @@ export default function ToolkitSection() {
       id="toolkit"
       className="relative scroll-mt-20 overflow-hidden border-t-2 border-ink bg-paper text-ink"
     >
-      <Star4 className="pointer-events-none absolute top-20 right-[6%] hidden w-14 text-red lg:block" />
+      <Parallax
+        speed={0.3}
+        rotate={20}
+        scale={0.04}
+        className="pointer-events-none absolute top-20 right-[6%] hidden lg:block"
+      >
+        <Star4 className="w-14 text-red" />
+      </Parallax>
 
       <div className="frame section-pad">
         <Reveal>

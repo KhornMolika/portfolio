@@ -96,7 +96,7 @@ export function TechTile({
   const fixed = FIXED_SIZES[size];
 
   return (
-    <span className="inline-flex flex-col items-center gap-1.5">
+    <span className="inline-flex flex-col items-center gap-1.5 transition-transform duration-300 hover:-translate-y-1">
       <span
         role="img"
         aria-label={spec.label}

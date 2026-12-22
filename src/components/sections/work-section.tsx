@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import AnimatedHeading from "@/components/motion/animated-heading";
+import Parallax from "@/components/motion/parallax";
 import Reveal from "@/components/motion/reveal";
 import SpotlightCard from "@/components/SpotlightCard";
 import { ProjectPreview } from "@/components/previews/project-previews";
@@ -41,7 +42,7 @@ function WorkCard({
         } as React.CSSProperties
       }
       className={cn(
-        "work-card rounded-none! border-2 border-ink bg-card p-0! text-ink [box-shadow:8px_8px_0_#111110!important]",
+        "work-card rounded-none! border-2 border-ink bg-card p-0! text-ink transition-transform duration-300 [box-shadow:8px_8px_0_#111110!important] hover:-translate-y-1",
         className,
       )}
     >
@@ -214,8 +215,10 @@ export default function WorkSection() {
       {/* Mobile, tablet & reduced motion */}
       <div className="work-fallback">
         <div className="frame space-y-8 pb-14">
-          {featuredProjects.map((project) => (
-            <WorkCard key={project.slug} project={project} className="w-full" />
+          {featuredProjects.map((project, index) => (
+            <Reveal key={project.slug} selector="" y={28} delay={index * 0.04}>
+              <WorkCard project={project} className="w-full" />
+            </Reveal>
           ))}
         </div>
       </div>
@@ -236,9 +239,9 @@ export default function WorkSection() {
                 />
               </div>
             </div>
-            <span data-reveal className="hidden sm:block">
+            <Parallax speed={0.25} rotate={18} className="hidden sm:block">
               <Burst className="w-14 text-ink" />
-            </span>
+            </Parallax>
           </div>
 
           <ul data-reveal className="mt-8 border-t-2 border-ink">

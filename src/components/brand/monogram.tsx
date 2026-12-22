@@ -69,16 +69,16 @@ export function ArrowDoodle({ className }: { className?: string }) {
       className={className}
     >
       <path
-        d="M92 14C66 18 40 34 24 58"
+        d="M94 18C68 18 64 46 30 50"
         stroke="currentColor"
-        strokeWidth="4.8"
+        strokeWidth="4.6"
         strokeLinecap="round"
         pathLength={1}
       />
       <path
-        d="M41 45L24 58L44 64"
+        d="M39 38L23 50L39 62"
         stroke="currentColor"
-        strokeWidth="4.8"
+        strokeWidth="4.6"
         strokeLinecap="round"
         strokeLinejoin="round"
         pathLength={1}
