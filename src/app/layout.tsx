@@ -150,7 +150,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${archivoBlack.variable}`}>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${spaceGrotesk.variable} ${archivoBlack.variable}`}
+    >
       <body className="paper-grid min-h-screen font-sans text-ink antialiased">
         <a href="#main-content" className="skip-link">
           Skip to content
