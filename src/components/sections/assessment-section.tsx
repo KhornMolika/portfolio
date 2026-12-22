@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 
 const summary = "One reusable engine for courses, surveys, risk checks and live quizzes.";
 const description =
-  "Multi-tenant NestJS API and Next.js admin frontend — nine question types, real-time sessions, AI grading and OAuth2 security.";
+  "Multi-tenant NestJS API and Next.js admin frontend: nine question types, real-time sessions, AI grading and OAuth2 security.";
 const capabilities = [
   "9 question types · self-paced & real-time",
   "Socket.IO live sessions backed by Redis",

@@ -61,7 +61,7 @@ export default function TornBand() {
   );
 
   return (
-    <section ref={root} id="statement" aria-label="Khorn Molika — statement portrait" className="relative scroll-mt-20">
+    <section ref={root} id="statement" aria-label="Khorn Molika statement portrait" className="relative scroll-mt-20">
       <TornEdge className="relative z-10 -mb-px" />
 
       <div className="relative overflow-hidden bg-ink text-paper">

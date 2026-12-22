@@ -2,7 +2,7 @@
   "name": "khorn-molika-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Editorial portfolio of Khorn Molika — software developer and FinTech intern.",
+  "description": "Editorial portfolio of Khorn Molika: software developer and FinTech intern.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

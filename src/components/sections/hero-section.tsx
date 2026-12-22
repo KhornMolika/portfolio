@@ -163,7 +163,7 @@ export default function HeroSection() {
         >
           <p className="flex items-start gap-2">
             <span className="mt-[0.28rem] inline-block size-2.5 shrink-0 bg-red" aria-hidden="true" />
-            <span>Khorn Molika — Full-Stack Developer</span>
+            <span>Khorn Molika · Full-Stack Developer</span>
           </p>
           <p className="text-ink-soft">Phnom Penh, KH · 2026</p>
         </div>
@@ -178,7 +178,7 @@ export default function HeroSection() {
             <Star4 className="w-7 text-red" />
           </Parallax>
           <h1 className="relative text-center">
-            <span className="sr-only">Khorn Molika — </span>
+            <span className="sr-only">Khorn Molika: </span>
             <span aria-hidden="true" className="block">
               <SplitText
                 text="PORTFOLIO"
@@ -220,7 +220,7 @@ export default function HeroSection() {
                 <div className="relative aspect-[4/5] overflow-hidden border border-ink/10 bg-[#dedad0]">
                   <Image
                     src="/images/portrait-avatar.png"
-                    alt="Khorn Molika — full-stack developer at the FinTech Center of FSA"
+                    alt="Khorn Molika, full-stack developer at the FinTech Center of FSA"
                     fill
                     priority
                     sizes="(min-width: 1024px) 340px, (min-width: 640px) 340px, 88vw"

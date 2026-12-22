@@ -178,7 +178,7 @@ export default function SiteHeader() {
       <div className="frame flex h-[76px] items-center justify-between gap-4">
         <Link
           href="/"
-          aria-label="Khorn Molika — home"
+          aria-label="Khorn Molika home"
           className="group flex items-center gap-2.5"
         >
           <span className="inline-flex bg-ink px-2.5 py-1.5 text-paper transition-colors duration-200 group-hover:bg-red-dark">

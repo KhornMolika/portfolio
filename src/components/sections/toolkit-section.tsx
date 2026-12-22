@@ -37,7 +37,7 @@ export default function ToolkitSection() {
               </div>
             </div>
             <p data-reveal className="max-w-xs text-[0.98rem] leading-relaxed font-medium text-ink-soft md:pb-2 md:text-right">
-              The right tool for the problem — nothing extra.
+              The right tool for the problem. Nothing extra.
             </p>
           </div>
         </Reveal>

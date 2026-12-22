@@ -32,7 +32,7 @@ export const notes: Note[] = [
       {
         heading: "One engine, many products",
         paragraphs: [
-          "The FinTech Center needed assessment capability that different products could reuse — e-learning modules, surveys, technology risk assessments and live quizzes. Rebuilding question authoring, delivery and grading in every product would have duplicated logic and weakened security.",
+          "The FinTech Center needed assessment capability that different products could reuse: e-learning modules, surveys, technology risk assessments and live quizzes. Rebuilding question authoring, delivery and grading in every product would have duplicated logic and weakened security.",
           "The answer was a reusable NestJS API with a Next.js admin frontend exposed as a module-federated remote.",
         ],
       },
@@ -91,7 +91,7 @@ export const notes: Note[] = [
         heading: "Testing the bridge",
         paragraphs: [
           "A mini app has to talk to the host. The Flutter runtime explores bridge capabilities such as biometrics, geolocation and camera access, while the inspector makes those integrations easier to debug before a build reaches a device.",
-          "The work I enjoy most is researching architectures that let mini apps be developed, tested and released more independently from the main Super App — without losing the platform's security guarantees.",
+          "The work I enjoy most is researching architectures that let mini apps be developed, tested and released more independently from the main Super App without losing the platform's security guarantees.",
         ],
       },
     ],
@@ -116,7 +116,7 @@ export const notes: Note[] = [
       {
         heading: "Protect the boring parts",
         bullets: [
-          "Hash client secrets with Argon2id — never store or log them in plain text.",
+          "Hash client secrets with Argon2id. Never store or log them in plain text.",
           "Rate-limit per client in Redis so one integration cannot exhaust shared capacity.",
           "Propagate tenant context explicitly and enforce it at the data-access layer.",
           "Keep service credentials and signing keys in environment configuration, never in source.",
@@ -126,7 +126,7 @@ export const notes: Note[] = [
       {
         heading: "Security is a product habit",
         paragraphs: [
-          "My cybersecurity track at TUX Global Institute and SOC labs through LetsDefend reinforce the same idea: secure software comes from small defaults repeated consistently — least privilege, clear boundaries, tested failure paths and documentation that stays close to the code.",
+          "My cybersecurity track at TUX Global Institute and SOC labs through LetsDefend reinforce the same idea: secure software comes from small defaults repeated consistently. That means least privilege, clear boundaries, tested failure paths and documentation that stays close to the code.",
           "I try to bring that mindset to every layer, from API contracts and database access to deployment configuration and the interfaces people use every day.",
         ],
       },

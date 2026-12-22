@@ -25,14 +25,14 @@ const archivoBlack = Archivo_Black({
   display: "swap",
 });
 
-const title = "Khorn Molika — Full-Stack Developer";
+const title = "Khorn Molika · Full-Stack Developer";
 const ogImage = "/og-image.png";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
     default: title,
-    template: "%s — Khorn Molika",
+    template: "%s | Khorn Molika",
   },
   description: siteConfig.description,
   keywords: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.github }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
-  applicationName: "Khorn Molika — Portfolio",
+  applicationName: "Khorn Molika Portfolio",
   manifest: "/manifest.webmanifest",
   alternates: { canonical: "/" },
   openGraph: {
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Khorn Molika — full-stack developer at the FinTech Center of FSA in Phnom Penh",
+        alt: "Khorn Molika, full-stack developer at the FinTech Center of FSA in Phnom Penh",
       },
     ],
   },

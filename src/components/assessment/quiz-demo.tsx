@@ -32,7 +32,7 @@ const questions: Question[] = [
     ],
     answer: 1,
     explanation:
-      "Client credentials lets services authenticate without a user context — the exact flow protecting the Assessment Service API.",
+      "Client credentials lets services authenticate without a user context. It is the exact flow protecting the Assessment Service API.",
   },
   {
     prompt: "Which Argon2 variant is memory-hard and recommended for password hashing?",
@@ -125,7 +125,7 @@ export default function QuizDemo({ className }: { className?: string }) {
             <p className="mt-4 max-w-sm text-[0.98rem] leading-relaxed text-ink-soft">
               {score === questions.length
                 ? "Engine working as intended. That is OAuth2, Argon2id and real-time delivery covered."
-                : "Nice work — the explanations above are the same decisions documented in the service's ADRs."}
+                : "Nice work. The explanations above are the same decisions documented in the service's ADRs."}
             </p>
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
               <Button
@@ -245,7 +245,7 @@ export default function QuizDemo({ className }: { className?: string }) {
                       </>
                     ) : (
                       <>
-                        <XCircle className="size-4" aria-hidden="true" /> Not quite — the
+                        <XCircle className="size-4" aria-hidden="true" /> Not quite. The
                         answer is {question.options[question.answer]}.
                       </>
                     )}
@@ -280,8 +280,8 @@ export default function QuizDemo({ className }: { className?: string }) {
 
         <noscript>
           <div className="mt-5 border-2 border-ink bg-paper p-4 text-sm leading-relaxed text-ink-soft">
-            JavaScript is off, so the interactive quiz is paused. Answers: 1 — Client
-            Credentials; 2 — Argon2id; 3 — WebSockets with Socket.IO.
+            JavaScript is off, so the interactive quiz is paused. Answers: 1) Client
+            Credentials; 2) Argon2id; 3) WebSockets with Socket.IO.
           </div>
         </noscript>
       </div>

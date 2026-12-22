@@ -6,7 +6,7 @@ import Reveal from "@/components/motion/reveal";
 import { TechRow } from "@/components/brand/tech-logos";
 import { notes } from "@/content/notes";
 
-const title = "Notes — Secure engineering & FinTech";
+const title = "Notes · Secure engineering & FinTech";
 const description =
   "Short engineering notes by Khorn Molika on multi-tenant APIs, Super App mini-app pipelines and security defaults for internal services.";
 
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Khorn Molika — Notes",
+        alt: "Khorn Molika · Notes",
       },
     ],
   },

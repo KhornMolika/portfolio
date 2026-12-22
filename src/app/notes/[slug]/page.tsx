@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: NotePageProps): Promise<Metad
 
   const path = `/notes/${note.slug}`;
   const ogImage = `/og/notes/${note.slug}.png`;
-  const title = `${note.title} — Note`;
+  const title = `${note.title} | Note`;
 
   return {
     title: { absolute: title },
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: NotePageProps): Promise<Metad
           width: 1200,
           height: 630,
           type: "image/png",
-          alt: `${note.title} — note by Khorn Molika`,
+          alt: `${note.title}, a note by Khorn Molika`,
         },
       ],
     },

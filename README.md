@@ -1,4 +1,4 @@
-# Khorn Molika — Portfolio
+# Khorn Molika: Portfolio
 
 Editorial portfolio for **Khorn Molika**, a full-stack developer at the FinTech Center of the General Secretariat of FSA in Phnom Penh, Cambodia.
 
@@ -15,13 +15,13 @@ The visual direction follows a paper-grid, paste-up poster concept: heavy black 
 - **React 19** + **TypeScript**
 - **Tailwind CSS v4** with CSS custom-property design tokens
 - **shadcn/ui** primitives (Button, Sheet, Tooltip, Sonner) restyled to the paper / ink / red system
-- **ReactBits** components — SplitText, LogoLoop, TiltedCard, SpotlightCard, Magnet
-- **GSAP + ScrollTrigger + `@gsap/react`** — masthead reveal, tech logo loop, 3D photo-card tilt, torn-band + decorative scroll parallax, pinned work rail, GSAP page-transition wipe, animated headings, footer wordmark, hide-on-scroll navbar with active-section pill + scroll progress
+- **ReactBits** components: SplitText, LogoLoop, TiltedCard, SpotlightCard, Magnet
+- **GSAP + ScrollTrigger + `@gsap/react`**: masthead reveal, tech logo loop, 3D photo-card tilt, torn-band + decorative scroll parallax, pinned work rail, GSAP page-transition wipe, animated headings, footer wordmark, hide-on-scroll navbar with active-section pill + scroll progress
 - **Lenis** smooth scrolling (disabled for reduced-motion visitors)
 - **Lucide** + **React Icons (Simple Icons / Font Awesome)** for real social and technology icons
 - **Sonner** toast feedback
 - **Vercel Web Analytics + Speed Insights** with lightweight click events for résumé, case studies, notes, social links and email copy
-- **GitHub Actions CI** — typecheck, lint and production build on push / PR
+- **GitHub Actions CI**: typecheck, lint and production build on push / PR
 
 ## Pages
 
@@ -67,18 +67,18 @@ NEXT_PUBLIC_SITE_URL=https://khornmolika.com
 
 Structured copy lives in:
 
-- [`src/content/portfolio.ts`](src/content/portfolio.ts) — `siteConfig`, `navItems`, `hero`, `toolkit`, `featuredProjects`, `archiveProjects`, `experience`, `education`, `skillGroups`, `contact`, `caseStudies`, `caseStudyOrder`
-- [`src/content/notes.ts`](src/content/notes.ts) — engineering notes, stack icons, chapters and related case studies
+- [`src/content/portfolio.ts`](src/content/portfolio.ts): `siteConfig`, `navItems`, `hero`, `toolkit`, `featuredProjects`, `archiveProjects`, `experience`, `education`, `skillGroups`, `contact`, `caseStudies`, `caseStudyOrder`
+- [`src/content/notes.ts`](src/content/notes.ts): engineering notes, stack icons, chapters and related case studies
 
 Assets:
 
-- `public/images/portrait-avatar.png` — clean transparent cutout of the real photo, used in the framed photo card and torn band
-- `public/images/avatar-head.png` — square head-and-shoulders crop used as the contact-card avatar
-- `public/Khorn-Molika-Resume.pdf` — one-page public résumé (referee contacts removed)
-- `public/og-image.png` — 1200×630 Open Graph image for the home page
-- `public/og/{slug}.png` — dedicated Open Graph cards for each case study
-- `public/og/notes/{slug}.png` — dedicated Open Graph cards for each note
-- `public/favicon.svg` — KM. mark
+- `public/images/portrait-avatar.png`: clean transparent cutout of the real photo, used in the framed photo card and torn band
+- `public/images/avatar-head.png`: square head-and-shoulders crop used as the contact-card avatar
+- `public/Khorn-Molika-Resume.pdf`: one-page public résumé (referee contacts removed)
+- `public/og-image.png`: 1200×630 Open Graph image for the home page
+- `public/og/{slug}.png`: dedicated Open Graph cards for each case study
+- `public/og/notes/{slug}.png`: dedicated Open Graph cards for each note
+- `public/favicon.svg`: KM. mark
 
 ## Project structure
 
@@ -113,8 +113,8 @@ src/
 - Project descriptions use only information already public in Khorn Molika's repositories, her résumé, or her public LinkedIn profile (`linkedin.com/in/molika-khorn-458811368`).
 - Assessment Service and FSA Super App are labelled as FinTech Center of the General Secretariat of FSA work (Full-Stack Engineering Intern and Full-Stack Developer respectively); Hotel Reservation System and Smart Pet Feeder are labelled as team or university group projects. Older or mostly third-party repositories are not presented as personal work.
 - Current role, employment dates, education dates and the LetsDefend SOC membership were cross-checked against her public LinkedIn profile in December 2026.
-- Engineering notes are short first-person drafts based on her public project work — review/edit the wording before sharing widely.
-- Interface previews and the interactive "Inside the build" tabs are illustrative, built from documented project features — they are not represented as production screenshots.
+- Engineering notes are short first-person drafts based on her public project work: review/edit the wording before sharing widely.
+- Interface previews and the interactive "Inside the build" tabs are illustrative, built from documented project features: they are not represented as production screenshots.
 - The portrait uses the real photograph as provided: background removed, original outfit retained, placed on the paper-grid card, torn band and contact-card avatar. Her face, glasses and hair are unchanged.
 
 ## Deployment

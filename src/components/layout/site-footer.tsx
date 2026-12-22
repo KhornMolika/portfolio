@@ -14,7 +14,7 @@ export default function SiteFooter() {
       <div className="frame pt-12 md:pt-16">
         <div className="grid gap-10 border-b border-paper/15 pb-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Link href="/" aria-label="Khorn Molika — home" className="inline-flex">
+            <Link href="/" aria-label="Khorn Molika home" className="inline-flex">
               <span className="inline-flex bg-paper px-2.5 py-1.5 text-ink">
                 <Monogram className="text-[1.9rem]" />
               </span>

@@ -31,13 +31,13 @@ export async function generateMetadata({
   const path = `/work/${study.slug}`;
   const ogImage = `/og/${study.slug}.png`;
   return {
-    title: { absolute: `${study.title} — Case study` },
+    title: { absolute: `${study.title} | Case study` },
     description: study.intro,
     alternates: { canonical: path },
     openGraph: {
       type: "article",
       url: path,
-      title: `${study.title} — Case study`,
+      title: `${study.title} | Case study`,
       description: study.intro,
       siteName: "Khorn Molika",
       images: [
@@ -46,13 +46,13 @@ export async function generateMetadata({
           width: 1200,
           height: 630,
           type: "image/png",
-          alt: `${study.title} — case study by Khorn Molika`,
+          alt: `${study.title}, a case study by Khorn Molika`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${study.title} — Case study`,
+      title: `${study.title} | Case study`,
       description: study.intro,
       images: [ogImage],
     },

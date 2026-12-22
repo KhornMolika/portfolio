@@ -91,7 +91,7 @@ export const navItems = [
 
 export const hero = {
   roleLine: "Full-Stack Developer · Cybersecurity Enthusiast",
-  intro: "I build secure fintech applications — from backend services to polished interfaces.",
+  intro: "I build secure fintech applications, from backend services to polished interfaces.",
   skills: [
     "typescript",
     "react",
@@ -296,7 +296,7 @@ export const skillGroups: SkillGroup[] = [
 export const contact = {
   heading: "Let's build something good.",
   copy: "Have a product or project in mind? Tell me what you're building.",
-  emailSubject: "Hello Molika — portfolio enquiry",
+  emailSubject: "Hello Molika: portfolio enquiry",
   availability: "Open to thoughtful collaborations",
 };
 
@@ -308,7 +308,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     intro:
       "A reusable, multi-tenant assessment engine for e-learning, surveys, risk checks and live quizzes.",
     meta: [
-      { label: "Role", value: "Full-Stack Engineering Intern — API, frontend and integration" },
+      { label: "Role", value: "Full-Stack Engineering Intern: API, frontend and integration" },
       { label: "Core stack", value: "NestJS · PostgreSQL · Redis · Socket.IO · Next.js" },
       { label: "Focus", value: "Multi-tenancy, live sessions and AI-assisted grading" },
     ],
@@ -359,7 +359,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     intro:
       "A proof of concept for governing, validating, building and releasing third-party mini apps inside one super-app ecosystem.",
     meta: [
-      { label: "Role", value: "Full-Stack Developer — gateway, backoffice and release pipeline" },
+      { label: "Role", value: "Full-Stack Developer: gateway, backoffice and release pipeline" },
       { label: "Core stack", value: "NestJS · Next.js 16 · Flutter · PostgreSQL · Jenkins · Nexus" },
       { label: "Status", value: "Proof of concept with containerised local deployment" },
     ],
@@ -371,7 +371,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "The brief",
         paragraphs: [
-          "The FinTech Center's Super App ecosystem lets partners publish mini apps — but open distribution creates risk. How do you validate third-party code, build it safely, test it on real devices and release it without turning the platform team into a manual gatekeeper?",
+          "The FinTech Center's Super App ecosystem lets partners publish mini apps, but open distribution creates risk. How do you validate third-party code, build it safely, test it on real devices and release it without turning the platform team into a manual gatekeeper?",
           "The platform explores one answer: a governed lifecycle that moves a partner's mini app from registration and submission through validation, automated builds and controlled distribution.",
         ],
       },
@@ -407,7 +407,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     intro:
       "A full-stack hotel booking platform with a React Router 7 frontend, a Spring Boot API and self-provisioned K3s infrastructure.",
     meta: [
-      { label: "Role", value: "Team project — React frontend, API contributions and infrastructure" },
+      { label: "Role", value: "Team project: React frontend, API contributions and infrastructure" },
       { label: "Core stack", value: "React Router 7 · Tailwind CSS 4 · Spring Boot · PostgreSQL · Docker · K3s" },
       { label: "Infrastructure", value: "Terraform · Ansible · GitHub Actions · Traefik · Let's Encrypt" },
     ],
@@ -437,8 +437,8 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "My part",
         paragraphs: [
-          "I contributed most heavily to the React Router frontend — the booking experience, room and reservation pages and shared UI — and also contributed to the Spring Boot API.",
-          "I authored the infrastructure repository: the Terraform and Ansible workflow that provisions and configures the K3s cluster on GCP, and the Kubernetes deployment manifests. Working across all three layers made the hand-offs concrete — from how the frontend requests availability to how Traefik routes traffic once the cluster is live.",
+          "I contributed most heavily to the React Router frontend: the booking experience, room and reservation pages and shared UI. I also contributed to the Spring Boot API.",
+          "I authored the infrastructure repository: the Terraform and Ansible workflow that provisions and configures the K3s cluster on GCP, and the Kubernetes deployment manifests. Working across all three layers made the hand-offs concrete, from how the frontend requests availability to how Traefik routes traffic once the cluster is live.",
         ],
       },
     ],
