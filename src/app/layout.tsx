@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Khorn Molika, full-stack developer at the FinTech Center of FSA in Phnom Penh",
+        alt: "Khorn Molika, full-stack developer at the FinTech Center of GS of FSA in Phnom Penh",
       },
     ],
   },

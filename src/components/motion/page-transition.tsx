@@ -182,7 +182,7 @@ export default function PageTransition() {
             <Monogram className="text-[clamp(3.2rem,8vw,5.6rem)]" />
           </span>
           <p className="mt-6 text-[0.78rem] font-semibold tracking-[0.14em] text-paper/65 uppercase">
-            Full-Stack Developer · FinTech Center of FSA
+            Full-Stack Developer · FinTech Center of GS of FSA
           </p>
         </div>
 

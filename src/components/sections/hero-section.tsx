@@ -208,7 +208,7 @@ export default function HeroSection() {
                 <div className="relative aspect-[4/5] overflow-hidden border border-ink/10 bg-paper-2">
                   <Image
                     src="/images/portrait-avatar.png"
-                    alt="Khorn Molika, full-stack developer at the FinTech Center of FSA"
+                    alt="Khorn Molika, full-stack developer at the FinTech Center of GS of FSA"
                     fill
                     priority
                     sizes="(min-width: 1280px) 460px, (min-width: 1024px) 390px, (min-width: 640px) 350px, 88vw"

@@ -70,7 +70,7 @@ export type CaseStudy = {
 export const siteConfig = {
   name: "Khorn Molika",
   initials: "KM",
-  role: "Full-Stack Developer · FinTech Center of FSA",
+  role: "Full-Stack Developer · FinTech Center of GS of FSA",
   location: "Phnom Penh, Cambodia",
   email: "molikakhorn71@gmail.com",
   github: "https://github.com/KhornMolika",
@@ -90,7 +90,7 @@ export const navItems = [
 ];
 
 export const hero = {
-  roleLine: "Full-Stack Developer · FinTech Center of FSA",
+  roleLine: "Full-Stack Developer · FinTech Center of GS of FSA",
   intro: "I build secure fintech applications, from backend services to polished interfaces.",
 };
 
@@ -121,7 +121,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     slug: "fsa-super-app",
     title: "FSA Super App Platform",
-    role: "FinTech Center of FSA · Proof of concept",
+    role: "FinTech Center of GS of FSA · Proof of concept",
     summary: "Validates, builds and ships third-party mini apps inside a super-app ecosystem.",
     stack: ["nestjs", "nextjs", "flutter", "postgresql", "jenkins", "docker"],
     links: [

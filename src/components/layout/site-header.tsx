@@ -268,7 +268,7 @@ export default function SiteHeader() {
                       Khorn Molika
                     </SheetTitle>
                     <SheetDescription className="mt-1.5 text-[0.78rem] leading-snug font-medium text-red-dark">
-                      Full-Stack Developer · FinTech Center of FSA
+                      Full-Stack Developer · FinTech Center of GS of FSA
                     </SheetDescription>
                   </div>
                 </div>
