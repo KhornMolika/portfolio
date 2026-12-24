@@ -13,7 +13,6 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 export default function TornBand() {
   const root = useRef<HTMLElement>(null);
   const portraitRef = useRef<HTMLDivElement>(null);
-  const wordRef = useRef<HTMLParagraphElement>(null);
 
   useGSAP(
     () => {
@@ -37,12 +36,14 @@ export default function TornBand() {
             },
           );
         }
-        if (wordRef.current) {
+        const words = gsap.utils.toArray<HTMLElement>("[data-wordmark-word]", root.current);
+        words.forEach((word, index) => {
+          const direction = index === 0 ? 1 : -1;
           gsap.fromTo(
-            wordRef.current,
-            { xPercent: -4 },
+            word,
+            { xPercent: -2 * direction },
             {
-              xPercent: 4,
+              xPercent: 2 * direction,
               ease: "none",
               scrollTrigger: {
                 trigger: root.current,
@@ -52,7 +53,7 @@ export default function TornBand() {
               },
             },
           );
-        }
+        });
       });
 
       return () => mm.revert();
@@ -65,28 +66,36 @@ export default function TornBand() {
       <TornEdge className="relative z-10 -mb-px" />
 
       <div className="relative overflow-hidden bg-ink text-paper">
-        <div className="relative h-[480px] overflow-hidden sm:h-[560px] md:h-[640px]">
-          <p
-            ref={wordRef}
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-0 text-center font-display text-[22vw] leading-[0.8] tracking-[-0.055em] text-paper uppercase will-change-transform md:flex-row md:gap-6 md:text-[10.8vw] md:leading-none md:whitespace-nowrap"
-          >
-            <span>Khorn</span>
-            <span>Molika</span>
-          </p>
+        <div className="relative h-[530px] overflow-hidden sm:h-[570px] md:h-[640px] lg:h-[620px] xl:h-[670px]">
+          <div className="relative z-10 mx-auto grid h-full w-full max-w-[110rem] grid-cols-2 grid-rows-[auto_1fr] items-center gap-x-4 px-5 pt-8 sm:px-8 sm:pt-10 md:px-10 lg:grid-cols-[1fr_auto_1fr] lg:grid-rows-1 lg:gap-x-0 lg:px-8 lg:pt-0 xl:px-12">
+            <span
+              data-wordmark-word
+              aria-hidden="true"
+              className="justify-self-start font-display text-[clamp(2.15rem,10.5vw,5rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-1 lg:row-start-1 lg:justify-self-center lg:text-[clamp(3.25rem,6.2vw,7rem)]"
+            >
+              Khorn
+            </span>
+            <span
+              data-wordmark-word
+              aria-hidden="true"
+              className="justify-self-end font-display text-[clamp(2.15rem,10.5vw,5rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-3 lg:row-start-1 lg:justify-self-center lg:text-[clamp(3.25rem,6.2vw,7rem)]"
+            >
+              Molika
+            </span>
 
-          <div
-            ref={portraitRef}
-            className="absolute inset-x-0 bottom-0 z-10 flex justify-center will-change-transform"
-          >
-            <Image
-              src="/images/portrait-avatar.png"
-              alt="Khorn Molika, full-stack developer at the FinTech Center of GS of FSA"
-              width={784}
-              height={842}
-              sizes="(min-width: 768px) 620px, 92vw"
-              className="red-outline h-[470px] w-auto max-w-[94vw] object-contain object-bottom select-none sm:h-[550px] md:h-[630px]"
-            />
+            <div
+              ref={portraitRef}
+              className="col-span-2 row-start-2 flex items-end justify-center self-end will-change-transform lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:h-full"
+            >
+              <Image
+                src="/images/portrait-avatar.png"
+                alt="Khorn Molika, full-stack developer at the FinTech Center of GS of FSA"
+                width={784}
+                height={842}
+                sizes="(min-width: 1280px) 568px, (min-width: 1024px) 503px, (min-width: 768px) 466px, (min-width: 640px) 400px, 94vw"
+                className="red-outline h-[390px] w-auto max-w-full object-contain object-bottom select-none sm:h-[430px] md:h-[500px] lg:h-[540px] xl:h-[610px]"
+              />
+            </div>
           </div>
 
           <Parallax
@@ -117,7 +126,6 @@ export default function TornBand() {
           >
             <Star4 className="w-6 text-red" />
           </Parallax>
-
         </div>
       </div>
 
