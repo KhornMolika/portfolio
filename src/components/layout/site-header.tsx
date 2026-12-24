@@ -254,7 +254,7 @@ export default function SiteHeader() {
             >
               <SheetHeader className="border-b-2 border-ink px-6 pt-8 pb-6 text-left">
                 <div className="flex items-center gap-3">
-                  <span className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-ink bg-[#dedad0]">
+                  <span className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-ink bg-paper-2">
                     <Image
                       src="/images/avatar-head.png"
                       alt=""
@@ -289,7 +289,7 @@ export default function SiteHeader() {
                       )}
                     >
                       {item.label}
-                      <ArrowUpRight className="size-5 text-red transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                      <ArrowUpRight className="size-5 text-red-dark transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1" />
                     </Link>
                   );
                 })}

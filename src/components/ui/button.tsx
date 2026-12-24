@@ -4,13 +4,13 @@ import { cn } from "cn"
 import { Slot } from "radix-ui"
 
 const buttonVariants = cva(
-  "inline-flex shrink-0 items-center justify-center gap-2 rounded-none text-sm font-semibold whitespace-nowrap transition-all duration-150 outline-none focus-visible:ring-2 focus-visible:ring-red focus-visible:ring-offset-2 focus-visible:ring-offset-paper disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+  "inline-flex shrink-0 items-center justify-center gap-2 rounded-none text-sm font-semibold whitespace-nowrap transition-all duration-150 outline-none focus-visible:ring-2 focus-visible:ring-red-dark focus-visible:ring-offset-2 focus-visible:ring-offset-paper disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
         default:
           "border-2 border-ink bg-ink text-paper hover:-translate-x-px hover:-translate-y-px hover:bg-red-dark hover:text-white",
-        destructive: "border-2 border-red-dark bg-red text-white hover:bg-red-dark",
+        destructive: "border-2 border-red-dark bg-red text-ink hover:bg-red-dark hover:text-paper",
         outline:
           "border-2 border-ink bg-card text-ink hover:-translate-x-px hover:-translate-y-px hover:bg-ink hover:text-paper",
         secondary: "border-2 border-ink bg-paper-2 text-ink hover:bg-amber",

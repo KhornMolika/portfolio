@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       "Portfolio of Khorn Molika, a full-stack developer at the FinTech Center of the General Secretariat of FSA.",
     start_url: "/",
     display: "standalone",
-    background_color: "#f2f0ea",
-    theme_color: "#f2f0ea",
+    background_color: "#fffbd3",
+    theme_color: "#fffbd3",
     icons: [
       {
         src: "/favicon.svg",

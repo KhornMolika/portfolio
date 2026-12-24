@@ -43,14 +43,14 @@ function PreviewFrame({
     <div
       aria-hidden="true"
       className={cn(
-        "overflow-hidden border border-brass-500/30 bg-forest-950 shadow-[0_36px_90px_-36px_rgba(0,0,0,0.85)]",
+        "overflow-hidden border border-brass-500/30 bg-forest-950 shadow-[0_36px_90px_-36px_rgba(51,25,21,0.55)]",
         className,
       )}
     >
       <div className="flex h-9 items-center gap-2 border-b border-brass-500/20 bg-forest-950 px-3 sm:px-4">
         <div className="flex shrink-0 gap-1.5">
           <span className="size-2 rounded-full bg-wine-700" />
-          <span className="size-2 rounded-full bg-brass-500/85" />
+          <span className="size-2 rounded-full bg-amber" />
           <span className="size-2 rounded-full bg-forest-600" />
         </div>
         <div className="mx-auto flex min-w-0 items-center gap-1.5 truncate bg-forest-850 px-3 py-1 text-[0.62rem] tracking-[0.02em] text-sand">
@@ -357,7 +357,7 @@ export function HotelPreview({ className }: { className?: string }) {
     <PreviewFrame
       url="hotel-booking / reservation"
       className={className}
-      bodyClassName="bg-[#efe5d4] text-forest-950"
+      bodyClassName="bg-[#f5edb9] text-forest-950"
     >
       <div className="p-4 sm:p-5">
         <div className="flex items-end justify-between gap-3 border-b border-forest-950/15 pb-3">
@@ -376,7 +376,7 @@ export function HotelPreview({ className }: { className?: string }) {
 
         <div className="mt-4 grid gap-3 sm:grid-cols-[1.15fr_0.85fr]">
           <div className="space-y-2.5">
-            <div className="overflow-hidden border border-forest-950/15 bg-[#f7f0e4]">
+            <div className="overflow-hidden border border-forest-950/15 bg-[#fffdeb]">
               <div className="relative h-24 overflow-hidden bg-forest-800 sm:h-28">
                 <div className="absolute top-0 right-8 h-full w-20 rounded-t-full bg-brass-500/25" />
                 <div className="absolute top-0 right-12 h-full w-12 rounded-t-full bg-brass-400/45" />
@@ -400,7 +400,7 @@ export function HotelPreview({ className }: { className?: string }) {
               </div>
             </div>
 
-            <div className="flex items-center justify-between border border-forest-950/15 bg-[#f7f0e4] px-3 py-2.5">
+            <div className="flex items-center justify-between border border-forest-950/15 bg-[#fffdeb] px-3 py-2.5">
               <div className="flex items-center gap-2.5 text-[0.66rem]">
                 <span className="flex size-7 items-center justify-center bg-brass-500/25 text-forest-950">
                   <Clock3 className="size-3.5" />

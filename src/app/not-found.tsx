@@ -13,7 +13,7 @@ export default function NotFound() {
       <div className="frame relative z-10">
         <p className="role-line role-line-red">404 · Page not found</p>
         <h1 className="display-xl mt-4 text-[clamp(4.8rem,16vw,14rem)] text-ink">
-          Lost <span className="text-red">page.</span>
+          Lost <span className="text-red-dark">page.</span>
         </h1>
         <Star4 className="mt-6 size-8 text-red" />
         <p className="body-copy mt-6 max-w-lg">

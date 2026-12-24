@@ -10,7 +10,7 @@ export default function SiteFooter() {
 
   return (
     <footer className="no-print relative bg-ink text-paper">
-      <TornEdge fill="#111110" className="relative -mb-px" />
+      <TornEdge fill="#331915" className="relative -mb-px" />
       <div className="frame pt-12 md:pt-16">
         <div className="grid gap-10 border-b border-paper/15 pb-10 md:grid-cols-12">
           <div className="md:col-span-5">

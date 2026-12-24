@@ -66,7 +66,7 @@ export default function NotesSection() {
                     {note.readingTime}
                   </span>
                   <ArrowUpRight
-                    className="size-5 text-red transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    className="size-5 text-red-dark transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                     aria-hidden="true"
                   />
                 </div>

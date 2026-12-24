@@ -94,7 +94,7 @@ export default function NotesPage() {
                   <div className="flex items-center justify-between gap-4 md:col-span-4 md:justify-end">
                     <TechRow names={note.stack.slice(0, 4)} size="xs" />
                     <ArrowUpRight
-                      className="size-5 shrink-0 text-red transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      className="size-5 shrink-0 text-red-dark transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                       aria-hidden="true"
                     />
                   </div>

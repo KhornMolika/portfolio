@@ -42,7 +42,7 @@ export default function CopyEmailButton() {
       className="h-12 px-6 shadow-[4px_4px_0_var(--ink)]"
     >
       {copied ? (
-        <Check className="size-4 text-red" aria-hidden="true" />
+        <Check className="size-4 text-red-dark" aria-hidden="true" />
       ) : (
         <Copy className="size-4" aria-hidden="true" />
       )}

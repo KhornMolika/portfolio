@@ -205,14 +205,14 @@ export default function HeroSection() {
                   />
                 ))}
 
-                <div className="relative aspect-[4/5] overflow-hidden border border-ink/10 bg-[#dedad0]">
+                <div className="relative aspect-[4/5] overflow-hidden border border-ink/10 bg-paper-2">
                   <Image
                     src="/images/portrait-avatar.png"
                     alt="Khorn Molika, full-stack developer at the FinTech Center of FSA"
                     fill
                     priority
                     sizes="(min-width: 1280px) 460px, (min-width: 1024px) 390px, (min-width: 640px) 350px, 88vw"
-                    className="object-contain object-bottom px-2 pt-4 drop-shadow-[0_6px_10px_rgba(17,17,16,0.12)]"
+                    className="object-contain object-bottom px-2 pt-4 drop-shadow-[0_6px_10px_rgba(51,25,21,0.14)]"
                   />
                 </div>
 

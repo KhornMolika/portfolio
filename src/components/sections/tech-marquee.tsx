@@ -51,7 +51,7 @@ export default function TechMarquee() {
         pauseOnHover
         hoverSpeed={10}
         fadeOut
-        fadeOutColor="#fbfaf7"
+        fadeOutColor="#fffdeb"
         fadeOutWidth={0.07}
         scaleOnHover={false}
         draggable={false}

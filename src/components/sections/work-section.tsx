@@ -29,7 +29,7 @@ function WorkCard({
 }) {
   return (
     <SpotlightCard
-      spotlightColor="rgba(255, 59, 48, 0.1)"
+      spotlightColor="rgba(138, 168, 50, 0.16)"
       intensity={0.85}
       spotlightSize={620}
       softness={0.85}
@@ -37,13 +37,13 @@ function WorkCard({
       grain={0}
       style={
         {
-          "--spotlight-card-surface": "#fbfaf7",
+          "--spotlight-card-surface": "#fffdeb",
           "--spotlight-card-shadow": "none",
           "--spotlight-card-border": "transparent",
         } as React.CSSProperties
       }
       className={cn(
-        "work-card rounded-none! border-2 border-ink bg-card p-0! text-ink transition-transform duration-300 [box-shadow:8px_8px_0_#111110!important] hover:-translate-y-1",
+        "work-card rounded-none! border-2 border-ink bg-card p-0! text-ink transition-transform duration-300 [box-shadow:8px_8px_0_#331915!important] hover:-translate-y-1",
         className,
       )}
     >
@@ -100,7 +100,7 @@ function WorkCard({
             perspective={1200}
             smoothness={0.72}
             glare={0.08}
-            glareColor="#ffe4e0"
+            glareColor="#dce8b0"
             shadow={0}
             parallax={0.45}
             radius={0}
@@ -218,7 +218,7 @@ export default function WorkSection() {
         <div className="pointer-events-none absolute inset-x-0 bottom-6 z-10">
           <div className="frame flex items-center gap-5 text-[0.78rem] font-medium text-ink-soft">
             <span className="inline-flex items-center gap-2 whitespace-nowrap">
-              <ArrowDown className="size-3.5 -rotate-90 text-red" aria-hidden="true" />
+              <ArrowDown className="size-3.5 -rotate-90 text-red-dark" aria-hidden="true" />
               Scroll to explore
             </span>
             <span className="h-0.5 flex-1 bg-ink/15">

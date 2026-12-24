@@ -39,7 +39,7 @@ export function Burst({ className }: { className?: string }) {
 export function TornEdge({
   flip = false,
   className,
-  fill = "#111110",
+  fill = "#331915",
 }: {
   flip?: boolean;
   className?: string;

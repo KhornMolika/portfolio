@@ -97,9 +97,9 @@ export default function QuizDemo({ className }: { className?: string }) {
         <div className="flex shrink-0 gap-1.5" aria-hidden="true">
           <span className="size-2.5 rounded-full bg-red" />
           <span className="size-2.5 rounded-full bg-amber" />
-          <span className="size-2.5 rounded-full bg-[#35c26a]" />
+          <span className="size-2.5 rounded-full bg-paper" />
         </div>
-        <div className="mx-auto flex min-w-0 items-center gap-1.5 bg-white/10 px-3 py-1 text-[0.72rem] text-paper/80">
+        <div className="mx-auto flex min-w-0 items-center gap-1.5 bg-paper/10 px-3 py-1 text-[0.72rem] text-paper/80">
           <LockKeyhole className="size-3 shrink-0" aria-hidden="true" />
           <span className="truncate">assessment-service / live preview</span>
         </div>
@@ -193,7 +193,7 @@ export default function QuizDemo({ className }: { className?: string }) {
                       />
                       <span
                         className={cn(
-                          "flex items-center gap-3.5 border-2 px-4 py-3.5 text-[0.94rem] leading-snug transition-all duration-150 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-red",
+                          "flex items-center gap-3.5 border-2 px-4 py-3.5 text-[0.94rem] leading-snug transition-all duration-150 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-red-dark",
                           !answered &&
                             "border-ink/15 bg-paper text-ink hover:-translate-y-px hover:border-ink hover:bg-amber/35",
                           showCorrect && "border-ink bg-ink text-paper shadow-[3px_3px_0_var(--red)]",
@@ -210,7 +210,7 @@ export default function QuizDemo({ className }: { className?: string }) {
                             showCorrect
                               ? "border-paper/50 bg-paper text-ink"
                               : showWrong
-                                ? "border-red bg-red text-white"
+                                ? "border-red bg-red text-ink"
                                 : "border-ink/30 bg-card text-ink",
                           )}
                         >

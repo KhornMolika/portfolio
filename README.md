@@ -2,7 +2,7 @@
 
 Editorial portfolio for **Khorn Molika**, a full-stack developer at the FinTech Center of the General Secretariat of FSA in Phnom Penh, Cambodia.
 
-The visual direction follows a paper-grid, paste-up poster concept: heavy black display type, red marker accents, framed cutout photography, torn-paper bands, coloured tool tiles and bold interface previews built in code from real project features.
+The visual direction follows a paper-grid, paste-up poster concept in a moon-cream, green-olive and dark-chocolate palette: heavy chocolate display type, olive marker accents, framed cutout photography, torn-paper bands, coloured tool tiles and bold interface previews built in code from real project features.
 
 ## Live
 
@@ -13,8 +13,8 @@ The visual direction follows a paper-grid, paste-up poster concept: heavy black 
 
 - **Next.js 16** (App Router, static rendering for home, case studies and notes)
 - **React 19** + **TypeScript**
-- **Tailwind CSS v4** with CSS custom-property design tokens
-- **shadcn/ui** primitives (Button, Sheet, Tooltip, Sonner) restyled to the paper / ink / red system
+- **Tailwind CSS v4** with CSS custom-property design tokens (palette: moon cream `#FFFBD3`, green olive `#8AA832`, dark chocolate `#331915`)
+- **shadcn/ui** primitives (Button, Sheet, Tooltip, Sonner) restyled to the cream / chocolate / olive system
 - **ReactBits** components: SplitText, LogoLoop, TiltedCard, SpotlightCard, Magnet
 - **GSAP + ScrollTrigger + `@gsap/react`**: masthead reveal, tech logo loop, 3D photo-card tilt, torn-band + decorative scroll parallax, pinned work rail, GSAP page-transition wipe, animated headings, footer wordmark, hide-on-scroll navbar with active-section pill + scroll progress
 - **Lenis** smooth scrolling (disabled for reduced-motion visitors)

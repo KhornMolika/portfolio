@@ -75,12 +75,12 @@ export default function ContactSection() {
                 rel="noreferrer"
                 className="link-underline text-ink"
               >
-                <FaLinkedinIn className="size-4 text-[#0a66c2]" aria-hidden="true" />
+                <FaLinkedinIn className="size-4 text-ink" aria-hidden="true" />
                 LinkedIn
                 <ArrowUpRight className="size-3.5" aria-hidden="true" />
               </a>
               <span className="inline-flex items-center gap-1.5 text-ink-soft">
-                <MapPin className="size-4 text-red" aria-hidden="true" />
+                <MapPin className="size-4 text-red-dark" aria-hidden="true" />
                 {siteConfig.location}
               </span>
             </div>
@@ -100,7 +100,7 @@ export default function ContactSection() {
                 <span className="selection-handle -right-[7px] -bottom-[7px]" aria-hidden="true" />
 
                 <div className="flex items-center gap-3.5">
-                  <span className="relative size-16 shrink-0 overflow-hidden rounded-full border-2 border-ink bg-[#dedad0]">
+                  <span className="relative size-16 shrink-0 overflow-hidden rounded-full border-2 border-ink bg-paper-2">
                     <Image
                       src="/images/avatar-head.png"
                       alt="Khorn Molika"

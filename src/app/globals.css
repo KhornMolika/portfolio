@@ -4,42 +4,42 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Page concept: graph paper, black ink, red marker */
-  --paper: #f2f0ea;
-  --paper-2: #e9e6de;
-  --card: #fbfaf7;
-  --ink: #111110;
-  --ink-soft: #2f2e2a;
-  --muted: #686660;
-  --red: #ff3b30;
-  --red-dark: #c2241b;
-  --red-soft: #ffe4e0;
-  --blue: #2f5bff;
-  --lime: #c8f56a;
-  --amber: #ffd43b;
-  --green: #137a44;
-  --purple: #7c4dff;
-  --orange: #ff7a1a;
-  --line: rgba(17, 17, 16, 0.15);
+  /* Page concept: moon-cream paper, green-olive accents, dark chocolate ink */
+  --paper: #fffbd3;
+  --paper-2: #f4ecb4;
+  --card: #fffdeb;
+  --ink: #331915;
+  --ink-soft: #4a2a22;
+  --muted: #6f5142;
+  --red: #8aa832;
+  --red-dark: #5a7514;
+  --red-soft: #edf2d4;
+  --blue: #3c5d6e;
+  --lime: #b9cf6a;
+  --amber: #f0d878;
+  --green: #3f6b22;
+  --purple: #6b4b60;
+  --orange: #c07a45;
+  --line: rgba(51, 25, 21, 0.16);
 
   /* Dark interface preview tokens (project stills & quiz chrome) */
-  --forest-950: #0e0e0d;
-  --forest-900: #171716;
-  --forest-850: #20201e;
-  --forest-800: #2c2c28;
-  --forest-700: #3b3b36;
-  --forest-600: #5c5c54;
-  --wine-950: #2b0907;
-  --wine-900: #3a0d0a;
-  --wine-800: #c92b22;
-  --wine-700: #ff3b30;
-  --brass-600: #d92b21;
-  --brass-500: #ff3b30;
-  --brass-400: #ff6b5c;
-  --brass-300: #ffc2ba;
-  --parchment: #f6f3ec;
-  --parchment-dim: #d2cfc7;
-  --sand: #a3a098;
+  --forest-950: #1b0d0b;
+  --forest-900: #2a1411;
+  --forest-850: #3a1d18;
+  --forest-800: #4c2a23;
+  --forest-700: #613931;
+  --forest-600: #7d5044;
+  --wine-950: #24120f;
+  --wine-900: #322a0d;
+  --wine-800: #5a7514;
+  --wine-700: #8aa832;
+  --brass-600: #5a7514;
+  --brass-500: #8aa832;
+  --brass-400: #b9cf6a;
+  --brass-300: #ddefa6;
+  --parchment: #fffbd3;
+  --parchment-dim: #e8dfb0;
+  --sand: #b8a98c;
 
   /* shadcn/ui tokens mapped to the paper / ink / red system */
   --radius: 0.125rem;
@@ -57,8 +57,8 @@
   --accent-foreground: var(--ink);
   --destructive: var(--red-dark);
   --border: var(--line);
-  --input: rgba(17, 17, 16, 0.32);
-  --ring: var(--red);
+  --input: rgba(51, 25, 21, 0.32);
+  --ring: var(--red-dark);
 }
 
 @theme inline {
@@ -124,7 +124,7 @@
 @layer base {
   * {
     border-color: var(--line);
-    outline-color: color-mix(in srgb, var(--red) 60%, transparent);
+    outline-color: color-mix(in srgb, var(--red-dark) 75%, transparent);
   }
 
   html {
@@ -145,7 +145,7 @@
 
   ::selection {
     background: var(--red);
-    color: #fff;
+    color: var(--ink);
   }
 
   h1,
@@ -167,7 +167,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--red);
+    outline: 2px solid var(--red-dark);
     outline-offset: 3px;
   }
 
@@ -191,8 +191,8 @@
 .paper-grid {
   background-color: var(--paper);
   background-image:
-    linear-gradient(rgba(17, 17, 16, 0.058) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(17, 17, 16, 0.058) 1px, transparent 1px),
+    linear-gradient(rgba(51, 25, 21, 0.085) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(51, 25, 21, 0.085) 1px, transparent 1px),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
   background-size: 34px 34px, 34px 34px, 220px 220px;
   background-position: center top;
@@ -201,16 +201,16 @@
 .paper-subtle {
   background-color: var(--card);
   background-image:
-    linear-gradient(rgba(17, 17, 16, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(17, 17, 16, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(51, 25, 21, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(51, 25, 21, 0.06) 1px, transparent 1px);
   background-size: 22px 22px;
 }
 
 .paper-grid-dark {
   background-color: var(--ink);
   background-image:
-    linear-gradient(rgba(246, 243, 236, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(246, 243, 236, 0.055) 1px, transparent 1px);
+    linear-gradient(rgba(255, 251, 211, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 251, 211, 0.06) 1px, transparent 1px);
   background-size: 34px 34px;
 }
 
@@ -318,7 +318,7 @@
   position: absolute;
   width: 0.72rem;
   height: 0.72rem;
-  background: #fff;
+  background: var(--card);
   border: 2px solid var(--red);
   z-index: 5;
 }
@@ -332,8 +332,8 @@
   position: absolute;
   width: 6.2rem;
   height: 1.75rem;
-  background: rgba(255, 214, 92, 0.82);
-  box-shadow: 0 1px 2px rgba(17, 17, 16, 0.12);
+  background: rgba(138, 168, 50, 0.8);
+  box-shadow: 0 1px 2px rgba(51, 25, 21, 0.14);
   transform: rotate(-4deg);
 }
 
