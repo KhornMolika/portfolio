@@ -22,10 +22,9 @@ export default function TornBand() {
         if (portraitRef.current) {
           gsap.fromTo(
             portraitRef.current,
-            { yPercent: 12, scale: 0.96 },
+            { scale: 0.985 },
             {
-              yPercent: -3,
-              scale: 1.02,
+              scale: 1,
               ease: "none",
               scrollTrigger: {
                 trigger: root.current,
@@ -41,9 +40,9 @@ export default function TornBand() {
           const direction = index === 0 ? 1 : -1;
           gsap.fromTo(
             word,
-            { xPercent: -2 * direction },
+            { xPercent: -0.9 * direction },
             {
-              xPercent: 2 * direction,
+              xPercent: 0.9 * direction,
               ease: "none",
               scrollTrigger: {
                 trigger: root.current,
@@ -67,18 +66,18 @@ export default function TornBand() {
 
       <div className="relative overflow-hidden bg-ink text-paper">
         <div className="relative h-[530px] overflow-hidden sm:h-[570px] md:h-[640px] lg:h-[620px] xl:h-[670px]">
-          <div className="relative z-10 mx-auto grid h-full w-full max-w-[110rem] grid-cols-2 grid-rows-[auto_1fr] items-center gap-x-4 px-5 pt-8 sm:px-8 sm:pt-10 md:px-10 lg:grid-cols-[1fr_auto_1fr] lg:grid-rows-1 lg:gap-x-0 lg:px-8 lg:pt-0 xl:px-12">
+          <div className="relative z-10 mx-auto grid h-full w-full max-w-[1500px] grid-cols-[minmax(0,1fr)_minmax(0,1fr)] grid-rows-[auto_1fr] items-center gap-x-4 px-5 pt-8 sm:px-8 sm:pt-10 md:px-10 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:grid-rows-1 lg:gap-x-0 lg:px-6 lg:pt-0">
             <span
               data-wordmark-word
               aria-hidden="true"
-              className="justify-self-start font-display text-[clamp(2.15rem,10.5vw,5rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-1 lg:row-start-1 lg:justify-self-center lg:text-[clamp(3.25rem,6.2vw,7rem)]"
+              className="justify-self-start font-display text-[clamp(2.2rem,11.4vw,5.6rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-1 lg:row-start-1 lg:text-[clamp(4.25rem,10.4vw,9.75rem)]"
             >
               Khorn
             </span>
             <span
               data-wordmark-word
               aria-hidden="true"
-              className="justify-self-end font-display text-[clamp(2.15rem,10.5vw,5rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-3 lg:row-start-1 lg:justify-self-center lg:text-[clamp(3.25rem,6.2vw,7rem)]"
+              className="justify-self-end font-display text-[clamp(2.2rem,11.4vw,5.6rem)] leading-none tracking-[-0.05em] text-paper uppercase will-change-transform lg:col-start-3 lg:row-start-1 lg:text-[clamp(4.25rem,10.4vw,9.75rem)]"
             >
               Molika
             </span>
@@ -93,7 +92,7 @@ export default function TornBand() {
                 width={784}
                 height={842}
                 sizes="(min-width: 1280px) 568px, (min-width: 1024px) 503px, (min-width: 768px) 466px, (min-width: 640px) 400px, 94vw"
-                className="red-outline h-[390px] w-auto max-w-full object-contain object-bottom select-none sm:h-[430px] md:h-[500px] lg:h-[540px] xl:h-[610px]"
+                className="red-outline h-[390px] w-auto max-w-full object-contain object-bottom select-none sm:h-[430px] md:h-[500px] lg:h-[540px] lg:translate-y-[22px] xl:h-[610px] xl:translate-y-[30px]"
               />
             </div>
           </div>
